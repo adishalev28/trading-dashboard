@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28 17:51:47",
+    "generatedAt": "2026-11-29 02:40:11",
     "source": "yfinance (live) + Finviz pre-screen",
     "fxSource": "frankfurter.dev",
-    "totalScanned": 956,
-    "passedFinviz": 956,
+    "totalScanned": 954,
+    "passedFinviz": 954,
     "finalCount": 280,
-    "note": "Screened 956 stocks. 280 passed Stage 2 / Warning filters."
+    "note": "Screened 954 stocks. 280 passed Stage 2 / Warning filters."
   },
   "fxRate": 3.3118,
   "commissionRoundTripUsd": 14,
@@ -19,7 +19,7 @@
     "aboveSma200": false
   },
   "breadth": {
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "indices": {
       "spy": {
         "price": 728.32,
@@ -36,13 +36,13 @@
     },
     "stage2": {
       "current": 239,
-      "prev5d": 196,
-      "changePct": 21.9
+      "prev5d": 205,
+      "changePct": 16.6
     },
     "breakouts": {
       "current": 40,
-      "prev5d": 26,
-      "changePct": 53.8
+      "prev5d": 30,
+      "changePct": 33.3
     }
   },
   "sectors": [
