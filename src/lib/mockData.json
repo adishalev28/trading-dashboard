@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29 18:22:29",
+    "generatedAt": "2026-11-30 03:00:09",
     "source": "yfinance (live) + Finviz pre-screen",
     "fxSource": "frankfurter.dev",
     "totalScanned": 954,
@@ -8,7 +8,7 @@
     "finalCount": 280,
     "note": "Screened 954 stocks. 280 passed Stage 2 / Warning filters."
   },
-  "fxRate": 3.3221,
+  "fxRate": 3.3023,
   "commissionRoundTripUsd": 14,
   "benchmark": {
     "symbol": "SPY",
@@ -19,7 +19,7 @@
     "aboveSma200": false
   },
   "breadth": {
-    "asOf": "2026-11-29",
+    "asOf": "2026-11-30",
     "indices": {
       "spy": {
         "price": 728.32,
@@ -36,13 +36,13 @@
     },
     "stage2": {
       "current": 239,
-      "prev5d": 205,
-      "changePct": 16.6
+      "prev5d": 224,
+      "changePct": 6.7
     },
     "breakouts": {
       "current": 40,
-      "prev5d": 30,
-      "changePct": 33.3
+      "prev5d": 38,
+      "changePct": 5.3
     }
   },
   "sectors": [
