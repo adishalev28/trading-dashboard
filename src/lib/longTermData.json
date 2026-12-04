@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04 10:51:19",
+    "generatedAt": "2026-12-04 18:25:52",
     "asOf": "2026-12-04",
     "trackingSince": "2026-09-11",
-    "passedFinviz": 50,
+    "passedFinviz": 54,
     "dropped": {
       "noFreeCashFlow": 2,
       "pegTooHigh": 4
     },
     "benchmark": {
       "symbol": "SPY",
-      "price": 739.18
+      "price": 729.03
     }
   },
   "criteria": [
@@ -57,10 +57,10 @@
   ],
   "summary": {
     "count": 94,
-    "avgReturn": -5.0,
-    "medianReturn": -4.5,
-    "avgSpyReturn": -2.8,
-    "beatSpyPct": 41
+    "avgReturn": -4.7,
+    "medianReturn": -4.1,
+    "avgSpyReturn": -4.2,
+    "beatSpyPct": 46
   },
   "picks": [
     {
@@ -69,7 +69,7 @@
       "sector": "Financial",
       "industry": "Credit Services",
       "marketCapB": 5.2,
-      "price": 153.0,
+      "price": 153.64,
       "salesGrowth5y": 50.3,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 34.8,
@@ -78,18 +78,38 @@
       "operMargin": 41.9,
       "debtEq": 0.37,
       "peg": 0.62,
-      "pFcf": 13.56,
+      "pFcf": 13.62,
       "forwardPe": null,
       "score": 99,
       "firstSeen": "2026-09-11"
+    },
+    {
+      "ticker": "ETON",
+      "companyName": "Eton Pharmaceuticals Inc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "marketCapB": 2.1,
+      "price": 71.37,
+      "salesGrowth5y": 359.6,
+      "epsGrowth5y": 33.7,
+      "epsGrowthNext5y": 125.4,
+      "roic": 50.3,
+      "grossMargin": 69.2,
+      "operMargin": 28.9,
+      "debtEq": 0.28,
+      "peg": 0.2,
+      "pFcf": 53.86,
+      "forwardPe": null,
+      "score": 89,
+      "firstSeen": "2026-12-04"
     },
     {
       "ticker": "RELY",
       "companyName": "Remitly Global Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "marketCapB": 5.0,
-      "price": 23.31,
+      "marketCapB": 5.2,
+      "price": 24.26,
       "salesGrowth5y": 44.8,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 65.0,
@@ -97,8 +117,8 @@
       "grossMargin": 61.0,
       "operMargin": 13.0,
       "debtEq": 0.03,
-      "peg": 0.32,
-      "pFcf": 11.58,
+      "peg": 0.33,
+      "pFcf": 12.05,
       "forwardPe": null,
       "score": 87,
       "firstSeen": "2026-09-11"
@@ -108,8 +128,8 @@
       "companyName": "Clear Secure Inc",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 7.1,
-      "price": 54.25,
+      "marketCapB": 7.4,
+      "price": 56.19,
       "salesGrowth5y": 31.3,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 37.8,
@@ -117,8 +137,8 @@
       "grossMargin": 64.2,
       "operMargin": 26.5,
       "debtEq": 0.9,
-      "peg": 0.59,
-      "pFcf": 15.56,
+      "peg": 0.61,
+      "pFcf": 16.12,
       "forwardPe": null,
       "score": 87,
       "firstSeen": "2026-11-16"
@@ -129,7 +149,7 @@
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
       "marketCapB": 5.5,
-      "price": 39.85,
+      "price": 39.96,
       "salesGrowth5y": 43.1,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 20.2,
@@ -137,8 +157,8 @@
       "grossMargin": 43.4,
       "operMargin": 20.1,
       "debtEq": 0.31,
-      "peg": 0.7,
-      "pFcf": 16.45,
+      "peg": 0.71,
+      "pFcf": 16.49,
       "forwardPe": null,
       "score": 83,
       "firstSeen": "2026-11-16"
@@ -148,8 +168,8 @@
       "companyName": "Ascendis Pharma A/S",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "marketCapB": 18.4,
-      "price": 280.47,
+      "marketCapB": 18.6,
+      "price": 283.61,
       "salesGrowth5y": 152.4,
       "epsGrowth5y": 14.8,
       "epsGrowthNext5y": null,
@@ -158,7 +178,7 @@
       "operMargin": 18.4,
       "debtEq": 0.3,
       "peg": null,
-      "pFcf": 30.77,
+      "pFcf": 31.11,
       "forwardPe": null,
       "score": 82,
       "firstSeen": "2026-09-11"
@@ -169,7 +189,7 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "marketCapB": 2.9,
-      "price": 13.14,
+      "price": 13.07,
       "salesGrowth5y": 64.6,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 20.1,
@@ -177,8 +197,8 @@
       "grossMargin": 68.5,
       "operMargin": 44.9,
       "debtEq": 0.46,
-      "peg": 0.73,
-      "pFcf": 21.93,
+      "peg": 0.72,
+      "pFcf": 21.82,
       "forwardPe": null,
       "score": 80,
       "firstSeen": "2026-11-16"
@@ -188,8 +208,8 @@
       "companyName": "Palantir Technologies Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "marketCapB": 428.6,
-      "price": 177.9,
+      "marketCapB": 431.3,
+      "price": 179.0,
       "salesGrowth5y": 32.6,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 71.8,
@@ -198,9 +218,29 @@
       "operMargin": 45.6,
       "debtEq": 0.02,
       "peg": 0.98,
-      "pFcf": 105.74,
+      "pFcf": 106.39,
       "forwardPe": null,
       "score": 76,
+      "firstSeen": "2026-09-11"
+    },
+    {
+      "ticker": "ARGX",
+      "companyName": "Argen X SE ADR",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "marketCapB": 74.6,
+      "price": 1186.56,
+      "salesGrowth5y": 151.4,
+      "epsGrowth5y": null,
+      "epsGrowthNext5y": 35.6,
+      "roic": 20.3,
+      "grossMargin": 89.5,
+      "operMargin": 28.8,
+      "debtEq": 0.01,
+      "peg": 0.88,
+      "pFcf": 64.57,
+      "forwardPe": null,
+      "score": 74,
       "firstSeen": "2026-09-11"
     },
     {
@@ -209,7 +249,7 @@
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
       "marketCapB": 6.2,
-      "price": 36.96,
+      "price": 37.21,
       "salesGrowth5y": 47.8,
       "epsGrowth5y": 62.4,
       "epsGrowthNext5y": 75.7,
@@ -218,27 +258,7 @@
       "operMargin": 14.6,
       "debtEq": 0.02,
       "peg": 0.32,
-      "pFcf": 20.89,
-      "forwardPe": null,
-      "score": 75,
-      "firstSeen": "2026-09-11"
-    },
-    {
-      "ticker": "ARGX",
-      "companyName": "Argen X SE ADR",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "marketCapB": 75.6,
-      "price": 1201.65,
-      "salesGrowth5y": 151.4,
-      "epsGrowth5y": null,
-      "epsGrowthNext5y": 35.6,
-      "roic": 20.3,
-      "grossMargin": 89.5,
-      "operMargin": 28.8,
-      "debtEq": 0.01,
-      "peg": 0.89,
-      "pFcf": 65.39,
+      "pFcf": 21.03,
       "forwardPe": null,
       "score": 74,
       "firstSeen": "2026-09-11"
@@ -248,8 +268,8 @@
       "companyName": "Airbnb Inc",
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
-      "marketCapB": 109.2,
-      "price": 182.95,
+      "marketCapB": 108.1,
+      "price": 181.17,
       "salesGrowth5y": 29.5,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 23.5,
@@ -257,8 +277,8 @@
       "grossMargin": 73.1,
       "operMargin": 22.6,
       "debtEq": 0.26,
-      "peg": 1.22,
-      "pFcf": 21.75,
+      "peg": 1.21,
+      "pFcf": 21.54,
       "forwardPe": null,
       "score": 71,
       "firstSeen": "2026-09-11"
@@ -268,8 +288,8 @@
       "companyName": "Arista Networks Inc",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "marketCapB": 244.0,
-      "price": 193.11,
+      "marketCapB": 246.1,
+      "price": 194.82,
       "salesGrowth5y": 31.2,
       "epsGrowth5y": 40.7,
       "epsGrowthNext5y": 35.8,
@@ -277,8 +297,28 @@
       "grossMargin": 62.9,
       "operMargin": 43.8,
       "debtEq": 0.0,
-      "peg": 0.89,
-      "pFcf": 48.63,
+      "peg": 0.9,
+      "pFcf": 49.06,
+      "forwardPe": null,
+      "score": 71,
+      "firstSeen": "2026-09-11"
+    },
+    {
+      "ticker": "OSCR",
+      "companyName": "Oscar Health Inc",
+      "sector": "Healthcare",
+      "industry": "Healthcare Plans",
+      "marketCapB": 8.0,
+      "price": 25.95,
+      "salesGrowth5y": 90.8,
+      "epsGrowth5y": 0.1,
+      "epsGrowthNext5y": null,
+      "roic": 32.2,
+      "grossMargin": null,
+      "operMargin": 5.4,
+      "debtEq": 0.19,
+      "peg": null,
+      "pFcf": 1.93,
       "forwardPe": null,
       "score": 71,
       "firstSeen": "2026-09-11"
@@ -288,8 +328,8 @@
       "companyName": "Exelixis Inc",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "marketCapB": 16.8,
-      "price": 68.8,
+      "marketCapB": 17.0,
+      "price": 69.76,
       "salesGrowth5y": 18.6,
       "epsGrowth5y": 51.2,
       "epsGrowthNext5y": 19.5,
@@ -297,8 +337,8 @@
       "grossMargin": 96.3,
       "operMargin": 40.2,
       "debtEq": 0.09,
-      "peg": 0.84,
-      "pFcf": 14.46,
+      "peg": 0.85,
+      "pFcf": 14.66,
       "forwardPe": null,
       "score": 70,
       "firstSeen": "2026-09-11"
@@ -309,7 +349,7 @@
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "marketCapB": 20.7,
-      "price": 35.63,
+      "price": 35.55,
       "salesGrowth5y": 49.5,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 30.5,
@@ -318,7 +358,7 @@
       "operMargin": 7.3,
       "debtEq": 0.0,
       "peg": 0.66,
-      "pFcf": 34.27,
+      "pFcf": 34.2,
       "forwardPe": null,
       "score": 70,
       "firstSeen": "2026-09-11"
@@ -329,7 +369,7 @@
       "sector": "Basic Materials",
       "industry": "Silver",
       "marketCapB": 3.4,
-      "price": 23.52,
+      "price": 23.77,
       "salesGrowth5y": 71.0,
       "epsGrowth5y": null,
       "epsGrowthNext5y": null,
@@ -338,7 +378,7 @@
       "operMargin": 57.7,
       "debtEq": 0.14,
       "peg": null,
-      "pFcf": 19.45,
+      "pFcf": 19.66,
       "forwardPe": null,
       "score": 68,
       "firstSeen": "2026-09-11"
@@ -349,7 +389,7 @@
       "sector": "Technology",
       "industry": "Computer Hardware",
       "marketCapB": 2.1,
-      "price": 5.39,
+      "price": 5.53,
       "salesGrowth5y": 31.9,
       "epsGrowth5y": -17.5,
       "epsGrowthNext5y": null,
@@ -358,7 +398,7 @@
       "operMargin": 24.0,
       "debtEq": 0.01,
       "peg": null,
-      "pFcf": 8.11,
+      "pFcf": 8.32,
       "forwardPe": null,
       "score": 65,
       "firstSeen": "2026-12-03"
@@ -368,8 +408,8 @@
       "companyName": "Appfolio Inc",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 7.5,
-      "price": 210.68,
+      "marketCapB": 7.7,
+      "price": 217.14,
       "salesGrowth5y": 25.1,
       "epsGrowth5y": -2.6,
       "epsGrowthNext5y": 24.2,
@@ -377,8 +417,8 @@
       "grossMargin": 61.9,
       "operMargin": 18.8,
       "debtEq": 0.05,
-      "peg": 1.05,
-      "pFcf": 26.48,
+      "peg": 1.08,
+      "pFcf": 27.29,
       "forwardPe": null,
       "score": 64,
       "firstSeen": "2026-09-11"
@@ -388,8 +428,8 @@
       "companyName": "Neurocrine Biosciences Inc",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "marketCapB": 17.3,
-      "price": 171.0,
+      "marketCapB": 17.8,
+      "price": 175.8,
       "salesGrowth5y": 22.3,
       "epsGrowth5y": 2.3,
       "epsGrowthNext5y": 36.9,
@@ -397,8 +437,8 @@
       "grossMargin": 96.4,
       "operMargin": 24.6,
       "debtEq": 0.1,
-      "peg": 0.48,
-      "pFcf": 17.79,
+      "peg": 0.49,
+      "pFcf": 18.29,
       "forwardPe": null,
       "score": 63,
       "firstSeen": "2026-09-11"
@@ -408,8 +448,8 @@
       "companyName": "Maplebear Inc",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "marketCapB": 13.4,
-      "price": 56.82,
+      "marketCapB": 13.3,
+      "price": 56.36,
       "salesGrowth5y": 20.4,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 30.9,
@@ -417,8 +457,8 @@
       "grossMargin": 71.6,
       "operMargin": 16.3,
       "debtEq": 0.01,
-      "peg": 0.62,
-      "pFcf": 11.11,
+      "peg": 0.61,
+      "pFcf": 11.02,
       "forwardPe": null,
       "score": 61,
       "firstSeen": "2026-09-11"
@@ -428,8 +468,8 @@
       "companyName": "Elastic N.V",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 8.6,
-      "price": 80.94,
+      "marketCapB": 8.5,
+      "price": 80.18,
       "salesGrowth5y": 23.4,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 22.9,
@@ -437,8 +477,8 @@
       "grossMargin": 75.5,
       "operMargin": 0.4,
       "debtEq": 0.44,
-      "peg": 0.89,
-      "pFcf": 23.33,
+      "peg": 0.88,
+      "pFcf": 23.11,
       "forwardPe": null,
       "score": 61,
       "firstSeen": "2026-11-21"
@@ -448,8 +488,8 @@
       "companyName": "Freshworks Inc",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 3.2,
-      "price": 12.2,
+      "marketCapB": 3.3,
+      "price": 12.7,
       "salesGrowth5y": 27.4,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 15.4,
@@ -457,8 +497,8 @@
       "grossMargin": 84.1,
       "operMargin": 7.8,
       "debtEq": 0.04,
-      "peg": 0.91,
-      "pFcf": 13.56,
+      "peg": 0.95,
+      "pFcf": 14.12,
       "forwardPe": null,
       "score": 61,
       "firstSeen": "2026-09-11"
@@ -468,8 +508,8 @@
       "companyName": "GigaCloud Technology Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "marketCapB": 2.5,
-      "price": 69.91,
+      "marketCapB": 2.6,
+      "price": 72.14,
       "salesGrowth5y": 36.2,
       "epsGrowth5y": 61.7,
       "epsGrowthNext5y": 24.9,
@@ -477,8 +517,8 @@
       "grossMargin": 24.4,
       "operMargin": 12.2,
       "debtEq": 0.84,
-      "peg": 0.5,
-      "pFcf": 17.95,
+      "peg": 0.51,
+      "pFcf": 18.53,
       "forwardPe": null,
       "score": 61,
       "firstSeen": "2026-10-08"
@@ -488,8 +528,8 @@
       "companyName": "Progyny Inc",
       "sector": "Healthcare",
       "industry": "Healthcare Plans",
-      "marketCapB": 2.7,
-      "price": 36.78,
+      "marketCapB": 2.8,
+      "price": 37.72,
       "salesGrowth5y": 30.2,
       "epsGrowth5y": 6.8,
       "epsGrowthNext5y": 42.2,
@@ -497,8 +537,8 @@
       "grossMargin": 24.9,
       "operMargin": 9.4,
       "debtEq": 0.06,
-      "peg": 0.54,
-      "pFcf": 15.08,
+      "peg": 0.56,
+      "pFcf": 15.46,
       "forwardPe": null,
       "score": 61,
       "firstSeen": "2026-09-11"
@@ -508,8 +548,8 @@
       "companyName": "Fortinet Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "marketCapB": 119.9,
-      "price": 163.24,
+      "marketCapB": 127.4,
+      "price": 173.35,
       "salesGrowth5y": 21.2,
       "epsGrowth5y": 33.0,
       "epsGrowthNext5y": 16.7,
@@ -517,10 +557,10 @@
       "grossMargin": 79.8,
       "operMargin": 32.9,
       "debtEq": 0.22,
-      "peg": 2.51,
-      "pFcf": 34.95,
+      "peg": 2.67,
+      "pFcf": 37.12,
       "forwardPe": null,
-      "score": 59,
+      "score": 58,
       "firstSeen": "2026-09-11"
     },
     {
@@ -528,8 +568,8 @@
       "companyName": "Monolithic Power System Inc",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "marketCapB": 67.8,
-      "price": 1390.0,
+      "marketCapB": 66.8,
+      "price": 1369.27,
       "salesGrowth5y": 27.0,
       "epsGrowth5y": 29.8,
       "epsGrowthNext5y": 49.8,
@@ -537,8 +577,8 @@
       "grossMargin": 55.3,
       "operMargin": 29.5,
       "debtEq": 0.01,
-      "peg": 0.6,
-      "pFcf": 111.24,
+      "peg": 0.59,
+      "pFcf": 109.58,
       "forwardPe": null,
       "score": 58,
       "firstSeen": "2026-09-22"
@@ -549,7 +589,7 @@
       "sector": "Energy",
       "industry": "Oil & Gas Midstream",
       "marketCapB": 3.4,
-      "price": 22.06,
+      "price": 22.23,
       "salesGrowth5y": 34.6,
       "epsGrowth5y": -1.9,
       "epsGrowthNext5y": null,
@@ -558,7 +598,7 @@
       "operMargin": 22.6,
       "debtEq": 0.42,
       "peg": null,
-      "pFcf": 5.45,
+      "pFcf": 5.49,
       "forwardPe": null,
       "score": 55,
       "firstSeen": "2026-09-11"
@@ -568,8 +608,8 @@
       "companyName": "Imax Corp",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "marketCapB": 2.7,
-      "price": 49.31,
+      "marketCapB": 2.8,
+      "price": 50.68,
       "salesGrowth5y": 24.5,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 20.1,
@@ -577,19 +617,39 @@
       "grossMargin": 61.7,
       "operMargin": 30.4,
       "debtEq": 0.5,
-      "peg": 1.1,
-      "pFcf": 18.95,
+      "peg": 1.13,
+      "pFcf": 19.48,
       "forwardPe": null,
       "score": 54,
       "firstSeen": "2026-11-16"
+    },
+    {
+      "ticker": "IAG",
+      "companyName": "Iamgold Corp",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "marketCapB": 10.5,
+      "price": 18.57,
+      "salesGrowth5y": 18.1,
+      "epsGrowth5y": 69.9,
+      "epsGrowthNext5y": 22.0,
+      "roic": 25.6,
+      "grossMargin": 50.9,
+      "operMargin": 49.1,
+      "debtEq": 0.12,
+      "peg": 0.38,
+      "pFcf": 6.11,
+      "forwardPe": null,
+      "score": 53,
+      "firstSeen": "2026-09-11"
     },
     {
       "ticker": "AVPT",
       "companyName": "AvePoint Inc",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "marketCapB": 3.9,
-      "price": 18.66,
+      "marketCapB": 4.0,
+      "price": 18.84,
       "salesGrowth5y": 22.6,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 26.7,
@@ -597,8 +657,8 @@
       "grossMargin": 72.8,
       "operMargin": 10.0,
       "debtEq": 0.07,
-      "peg": 1.4,
-      "pFcf": 40.56,
+      "peg": 1.42,
+      "pFcf": 40.97,
       "forwardPe": null,
       "score": 52,
       "firstSeen": "2026-09-11"
@@ -608,8 +668,8 @@
       "companyName": "Shopify Inc",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 176.2,
-      "price": 137.0,
+      "marketCapB": 181.7,
+      "price": 141.24,
       "salesGrowth5y": 31.6,
       "epsGrowth5y": 28.7,
       "epsGrowthNext5y": 31.9,
@@ -617,8 +677,8 @@
       "grossMargin": 47.4,
       "operMargin": 18.1,
       "debtEq": 0.01,
-      "peg": 1.76,
-      "pFcf": 67.14,
+      "peg": 1.81,
+      "pFcf": 69.22,
       "forwardPe": null,
       "score": 51,
       "firstSeen": "2026-09-14"
@@ -628,8 +688,8 @@
       "companyName": "Phillips 66",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "marketCapB": 99.7,
-      "price": 255.66,
+      "marketCapB": 96.9,
+      "price": 248.46,
       "salesGrowth5y": 15.7,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 48.0,
@@ -638,7 +698,7 @@
       "operMargin": 9.6,
       "debtEq": 0.54,
       "peg": 0.17,
-      "pFcf": 8.07,
+      "pFcf": 7.84,
       "forwardPe": null,
       "score": 48,
       "firstSeen": "2026-11-16"
@@ -648,17 +708,17 @@
       "companyName": "DocuSign Inc",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 15.2,
-      "price": 81.2,
+      "marketCapB": 16.6,
+      "price": 89.06,
       "salesGrowth5y": 17.2,
       "epsGrowth5y": null,
-      "epsGrowthNext5y": 14.3,
+      "epsGrowthNext5y": 14.1,
       "roic": 19.2,
       "grossMargin": 79.6,
       "operMargin": 13.3,
       "debtEq": 0.12,
-      "peg": 1.09,
-      "pFcf": 11.99,
+      "peg": 1.22,
+      "pFcf": 13.15,
       "forwardPe": null,
       "score": 47,
       "firstSeen": "2026-09-11"
@@ -668,8 +728,8 @@
       "companyName": "Spotify Technology SA",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "marketCapB": 130.0,
-      "price": 631.3,
+      "marketCapB": 130.7,
+      "price": 634.74,
       "salesGrowth5y": 16.6,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 23.0,
@@ -677,8 +737,8 @@
       "grossMargin": 33.0,
       "operMargin": 14.6,
       "debtEq": 0.05,
-      "peg": 1.65,
-      "pFcf": 35.12,
+      "peg": 1.66,
+      "pFcf": 35.31,
       "forwardPe": null,
       "score": 47,
       "firstSeen": "2026-09-11"
@@ -688,8 +748,8 @@
       "companyName": "Paylocity Holding Corp",
       "sector": "Technology",
       "industry": "Software - Application",
-      "marketCapB": 9.5,
-      "price": 183.14,
+      "marketCapB": 9.7,
+      "price": 185.92,
       "salesGrowth5y": 22.8,
       "epsGrowth5y": 31.4,
       "epsGrowthNext5y": 10.8,
@@ -697,10 +757,30 @@
       "grossMargin": 68.0,
       "operMargin": 22.0,
       "debtEq": 0.16,
-      "peg": 1.69,
-      "pFcf": 19.38,
+      "peg": 1.71,
+      "pFcf": 19.68,
       "forwardPe": null,
       "score": 46,
+      "firstSeen": "2026-09-11"
+    },
+    {
+      "ticker": "META",
+      "companyName": "Meta Platforms Inc",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "marketCapB": 1611.0,
+      "price": 630.21,
+      "salesGrowth5y": 18.5,
+      "epsGrowth5y": 18.4,
+      "epsGrowthNext5y": 19.4,
+      "roic": 19.7,
+      "grossMargin": 81.0,
+      "operMargin": 32.9,
+      "debtEq": 0.41,
+      "peg": 0.95,
+      "pFcf": 56.23,
+      "forwardPe": null,
+      "score": 45,
       "firstSeen": "2026-09-11"
     },
     {
@@ -708,8 +788,8 @@
       "companyName": "Everpure Inc",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "marketCapB": 37.6,
-      "price": 113.0,
+      "marketCapB": 37.9,
+      "price": 113.85,
       "salesGrowth5y": 16.8,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 41.9,
@@ -718,7 +798,7 @@
       "operMargin": 6.7,
       "debtEq": 0.15,
       "peg": 0.63,
-      "pFcf": 110.61,
+      "pFcf": 111.44,
       "forwardPe": null,
       "score": 45,
       "firstSeen": "2026-11-21"
@@ -728,8 +808,8 @@
       "companyName": "EOG Resources Inc",
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
-      "marketCapB": 78.1,
-      "price": 150.62,
+      "marketCapB": 77.8,
+      "price": 150.13,
       "salesGrowth5y": 17.9,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 15.8,
@@ -738,7 +818,7 @@
       "operMargin": 37.2,
       "debtEq": 0.25,
       "peg": 0.56,
-      "pFcf": 10.56,
+      "pFcf": 10.52,
       "forwardPe": null,
       "score": 42,
       "firstSeen": "2026-09-11"
@@ -748,8 +828,8 @@
       "companyName": "SiriusPoint Ltd",
       "sector": "Financial",
       "industry": "Insurance - Reinsurance",
-      "marketCapB": 3.0,
-      "price": 26.29,
+      "marketCapB": 3.1,
+      "price": 26.6,
       "salesGrowth5y": 29.8,
       "epsGrowth5y": 19.8,
       "epsGrowthNext5y": 5.0,
@@ -757,8 +837,8 @@
       "grossMargin": null,
       "operMargin": 20.1,
       "debtEq": 0.31,
-      "peg": 1.95,
-      "pFcf": 11.8,
+      "peg": 1.97,
+      "pFcf": 11.94,
       "forwardPe": null,
       "score": 39,
       "firstSeen": "2026-09-11"
@@ -768,8 +848,8 @@
       "companyName": "HF Sinclair Corp",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "marketCapB": 15.7,
-      "price": 91.39,
+      "marketCapB": 15.4,
+      "price": 89.99,
       "salesGrowth5y": 19.1,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 14.4,
@@ -778,7 +858,7 @@
       "operMargin": 13.9,
       "debtEq": 0.28,
       "peg": 0.4,
-      "pFcf": 4.79,
+      "pFcf": 4.71,
       "forwardPe": null,
       "score": 38,
       "firstSeen": "2026-11-16"
@@ -788,8 +868,8 @@
       "companyName": "Equinor ASA ADR",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "marketCapB": 94.3,
-      "price": 39.44,
+      "marketCapB": 94.4,
+      "price": 39.49,
       "salesGrowth5y": 18.3,
       "epsGrowth5y": null,
       "epsGrowthNext5y": 15.7,
@@ -798,7 +878,7 @@
       "operMargin": 32.7,
       "debtEq": 0.66,
       "peg": 0.49,
-      "pFcf": 8.3,
+      "pFcf": 8.31,
       "forwardPe": null,
       "score": 37,
       "firstSeen": "2026-11-16"
@@ -808,8 +888,8 @@
       "companyName": "ExlService Holdings Inc",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "marketCapB": 6.8,
-      "price": 45.11,
+      "marketCapB": 7.0,
+      "price": 46.17,
       "salesGrowth5y": 16.9,
       "epsGrowth5y": 24.4,
       "epsGrowthNext5y": 16.0,
@@ -817,10 +897,10 @@
       "grossMargin": 35.0,
       "operMargin": 14.0,
       "debtEq": 0.66,
-      "peg": 1.06,
-      "pFcf": 25.08,
+      "peg": 1.08,
+      "pFcf": 25.67,
       "forwardPe": null,
-      "score": 35,
+      "score": 34,
       "firstSeen": "2026-09-11"
     },
     {
@@ -828,8 +908,8 @@
       "companyName": "SharkNinja Inc",
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
-      "marketCapB": 36.5,
-      "price": 258.92,
+      "marketCapB": 37.0,
+      "price": 262.39,
       "salesGrowth5y": 18.4,
       "epsGrowth5y": 16.0,
       "epsGrowthNext5y": 19.5,
@@ -837,8 +917,8 @@
       "grossMargin": 51.1,
       "operMargin": 15.6,
       "debtEq": 0.29,
-      "peg": 1.68,
-      "pFcf": 71.73,
+      "peg": 1.7,
+      "pFcf": 72.69,
       "forwardPe": null,
       "score": 34,
       "firstSeen": "2026-09-11"
@@ -848,8 +928,8 @@
       "companyName": "Progressive Corp",
       "sector": "Financial",
       "industry": "Insurance - Property & Casualty",
-      "marketCapB": 136.2,
-      "price": 235.83,
+      "marketCapB": 132.0,
+      "price": 228.48,
       "salesGrowth5y": 15.5,
       "epsGrowth5y": 14.8,
       "epsGrowthNext5y": -4.3,
@@ -858,7 +938,7 @@
       "operMargin": 16.4,
       "debtEq": 0.24,
       "peg": null,
-      "pFcf": 8.95,
+      "pFcf": 8.67,
       "forwardPe": null,
       "score": 33,
       "firstSeen": "2026-09-11"
@@ -868,8 +948,8 @@
       "companyName": "United Therapeutics Corp",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "marketCapB": 24.1,
-      "price": 564.75,
+      "marketCapB": 23.9,
+      "price": 562.17,
       "salesGrowth5y": 16.5,
       "epsGrowth5y": 19.3,
       "epsGrowthNext5y": 7.1,
@@ -877,8 +957,8 @@
       "grossMargin": 86.3,
       "operMargin": 43.6,
       "debtEq": 0.0,
-      "peg": 2.72,
-      "pFcf": 27.84,
+      "peg": 2.71,
+      "pFcf": 27.72,
       "forwardPe": null,
       "score": 31,
       "firstSeen": "2026-09-30"
@@ -888,8 +968,8 @@
       "companyName": "S&P Global Inc",
       "sector": "Financial",
       "industry": "Financial Data & Stock Exchanges",
-      "marketCapB": 134.5,
-      "price": 463.87,
+      "marketCapB": 136.2,
+      "price": 469.98,
       "salesGrowth5y": 15.6,
       "epsGrowth5y": 8.7,
       "epsGrowthNext5y": 10.5,
@@ -897,8 +977,8 @@
       "grossMargin": 63.9,
       "operMargin": 45.5,
       "debtEq": 0.69,
-      "peg": 2.2,
-      "pFcf": 23.84,
+      "peg": 2.23,
+      "pFcf": 24.15,
       "forwardPe": null,
       "score": 30,
       "firstSeen": "2026-11-16"
@@ -908,8 +988,8 @@
       "companyName": "Guardian Pharmacy Services Inc",
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
-      "marketCapB": 3.4,
-      "price": 52.94,
+      "marketCapB": 3.5,
+      "price": 54.78,
       "salesGrowth5y": 16.3,
       "epsGrowth5y": 31.2,
       "epsGrowthNext5y": 16.1,
@@ -917,8 +997,8 @@
       "grossMargin": 22.4,
       "operMargin": 6.3,
       "debtEq": 0.13,
-      "peg": 2.19,
-      "pFcf": 34.88,
+      "peg": 2.27,
+      "pFcf": 36.09,
       "forwardPe": null,
       "score": 29,
       "firstSeen": "2026-09-11"
@@ -928,8 +1008,8 @@
       "companyName": "Texas Roadhouse Inc",
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
-      "marketCapB": 12.8,
-      "price": 195.54,
+      "marketCapB": 12.7,
+      "price": 193.45,
       "salesGrowth5y": 19.6,
       "epsGrowth5y": 68.6,
       "epsGrowthNext5y": 13.3,
@@ -937,8 +1017,8 @@
       "grossMargin": 12.1,
       "operMargin": 8.2,
       "debtEq": 0.7,
-      "peg": 1.99,
-      "pFcf": 31.86,
+      "peg": 1.97,
+      "pFcf": 31.52,
       "forwardPe": null,
       "score": 24,
       "firstSeen": "2026-09-11"
@@ -954,9 +1034,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 169.48,
-      "currentPrice": 182.95,
-      "returnPct": 7.9,
-      "spyReturnPct": -3.4
+      "currentPrice": 181.17,
+      "returnPct": 6.9,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "ACAD",
@@ -967,9 +1047,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 27.87,
-      "currentPrice": 17.9,
-      "returnPct": -35.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 17.92,
+      "returnPct": -35.7,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "AEM",
@@ -980,9 +1060,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 198.76,
-      "currentPrice": 178.79,
-      "returnPct": -10.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 182.94,
+      "returnPct": -8.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "ANET",
@@ -993,9 +1073,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 199.68,
-      "currentPrice": 193.11,
-      "returnPct": -3.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 194.82,
+      "returnPct": -2.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "APPF",
@@ -1006,9 +1086,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 207.85,
-      "currentPrice": 210.68,
-      "returnPct": 1.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 217.14,
+      "returnPct": 4.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "ARGX",
@@ -1019,9 +1099,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 992.52,
-      "currentPrice": 1201.65,
-      "returnPct": 21.1,
-      "spyReturnPct": -3.4
+      "currentPrice": 1186.56,
+      "returnPct": 19.6,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "ASML",
@@ -1032,9 +1112,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 1706.48,
-      "currentPrice": 1368.22,
-      "returnPct": -19.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 1334.89,
+      "returnPct": -21.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "ASND",
@@ -1045,9 +1125,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 264.17,
-      "currentPrice": 280.47,
-      "returnPct": 6.2,
-      "spyReturnPct": -3.4
+      "currentPrice": 283.61,
+      "returnPct": 7.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "AU",
@@ -1058,9 +1138,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 103.9,
-      "currentPrice": 81.01,
-      "returnPct": -22.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 82.85,
+      "returnPct": -20.3,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "AUPH",
@@ -1071,9 +1151,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 16.16,
-      "currentPrice": 14.87,
-      "returnPct": -8.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 14.94,
+      "returnPct": -7.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "AVPT",
@@ -1084,9 +1164,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 12.69,
-      "currentPrice": 18.66,
-      "returnPct": 47.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 18.84,
+      "returnPct": 48.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "AYA",
@@ -1097,9 +1177,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 27.81,
-      "currentPrice": 23.52,
-      "returnPct": -15.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 23.77,
+      "returnPct": -14.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "BVN",
@@ -1110,9 +1190,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 33.88,
-      "currentPrice": 21.96,
-      "returnPct": -35.2,
-      "spyReturnPct": -3.4
+      "currentPrice": 22.7,
+      "returnPct": -33.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "BWLP",
@@ -1123,9 +1203,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 24.86,
-      "currentPrice": 22.06,
-      "returnPct": -11.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 22.23,
+      "returnPct": -10.6,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "CART",
@@ -1136,9 +1216,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 48.13,
-      "currentPrice": 56.82,
-      "returnPct": 18.1,
-      "spyReturnPct": -3.4
+      "currentPrice": 56.36,
+      "returnPct": 17.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "CLS",
@@ -1149,9 +1229,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 339.82,
-      "currentPrice": 230.19,
-      "returnPct": -32.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 206.22,
+      "returnPct": -39.3,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "CNQ",
@@ -1162,9 +1242,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 49.46,
-      "currentPrice": 47.06,
-      "returnPct": -4.9,
-      "spyReturnPct": -3.4
+      "currentPrice": 47.0,
+      "returnPct": -5.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "CRS",
@@ -1175,9 +1255,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 445.67,
-      "currentPrice": 321.89,
-      "returnPct": -27.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 307.43,
+      "returnPct": -31.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "CVE",
@@ -1188,9 +1268,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 32.76,
-      "currentPrice": 28.42,
-      "returnPct": -13.2,
-      "spyReturnPct": -3.4
+      "currentPrice": 28.16,
+      "returnPct": -14.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "DLO",
@@ -1201,9 +1281,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 14.82,
-      "currentPrice": 12.21,
-      "returnPct": -17.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 12.2,
+      "returnPct": -17.7,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "DOCU",
@@ -1214,9 +1294,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 66.25,
-      "currentPrice": 81.2,
-      "returnPct": 22.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 89.06,
+      "returnPct": 34.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "DUOL",
@@ -1227,9 +1307,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 144.41,
-      "currentPrice": 155.98,
-      "returnPct": 8.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 163.27,
+      "returnPct": 13.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "DXCM",
@@ -1240,9 +1320,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 83.09,
-      "currentPrice": 71.54,
-      "returnPct": -13.9,
-      "spyReturnPct": -3.4
+      "currentPrice": 72.68,
+      "returnPct": -12.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "EOG",
@@ -1253,9 +1333,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 146.51,
-      "currentPrice": 150.62,
-      "returnPct": 2.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 150.13,
+      "returnPct": 2.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "ERO",
@@ -1266,9 +1346,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 35.54,
-      "currentPrice": 22.74,
-      "returnPct": -36.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 22.8,
+      "returnPct": -35.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "EXEL",
@@ -1279,9 +1359,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 56.54,
-      "currentPrice": 68.8,
-      "returnPct": 21.7,
-      "spyReturnPct": -3.4
+      "currentPrice": 69.76,
+      "returnPct": 23.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "EXLS",
@@ -1292,9 +1372,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 35.12,
-      "currentPrice": 45.11,
-      "returnPct": 28.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 46.17,
+      "returnPct": 31.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "FIX",
@@ -1305,9 +1385,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 1680.55,
-      "currentPrice": 1250.67,
-      "returnPct": -25.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 1190.94,
+      "returnPct": -29.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "FRSH",
@@ -1318,9 +1398,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 11.89,
-      "currentPrice": 12.2,
-      "returnPct": 2.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 12.7,
+      "returnPct": 6.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "FSM",
@@ -1331,9 +1411,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 11.95,
-      "currentPrice": 8.56,
-      "returnPct": -28.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 8.6,
+      "returnPct": -28.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "FTNT",
@@ -1344,9 +1424,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 155.81,
-      "currentPrice": 163.24,
-      "returnPct": 4.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 173.35,
+      "returnPct": 11.3,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "GFI",
@@ -1357,9 +1437,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 44.83,
-      "currentPrice": 36.38,
-      "returnPct": -18.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 36.9,
+      "returnPct": -17.7,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "GLBE",
@@ -1370,9 +1450,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 37.27,
-      "currentPrice": 36.96,
-      "returnPct": -0.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 37.21,
+      "returnPct": -0.2,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "GOOG",
@@ -1383,9 +1463,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 336.3,
-      "currentPrice": 287.74,
-      "returnPct": -14.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 281.2,
+      "returnPct": -16.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "GOOGL",
@@ -1396,9 +1476,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 339.3,
-      "currentPrice": 291.71,
-      "returnPct": -14.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 284.98,
+      "returnPct": -16.0,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "GRDN",
@@ -1409,9 +1489,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 44.4,
-      "currentPrice": 52.94,
-      "returnPct": 19.2,
-      "spyReturnPct": -3.4
+      "currentPrice": 54.78,
+      "returnPct": 23.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "HAFN",
@@ -1422,9 +1502,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 9.37,
-      "currentPrice": 8.91,
-      "returnPct": -4.9,
-      "spyReturnPct": -3.4
+      "currentPrice": 9.01,
+      "returnPct": -3.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "HMY",
@@ -1435,9 +1515,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 20.55,
-      "currentPrice": 14.46,
-      "returnPct": -29.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 14.83,
+      "returnPct": -27.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "HRMY",
@@ -1448,22 +1528,22 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 41.64,
-      "currentPrice": 35.83,
-      "returnPct": -14.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 36.47,
+      "returnPct": -12.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "IAG",
       "companyName": "Iamgold Corp",
       "sector": "Basic Materials",
       "firstSeen": "2026-09-11",
-      "lastSeen": "2026-12-03",
-      "inList": false,
+      "lastSeen": "2026-12-04",
+      "inList": true,
       "daysTracked": 84,
       "entryPrice": 20.15,
-      "currentPrice": 18.01,
-      "returnPct": -10.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 18.57,
+      "returnPct": -7.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "IESC",
@@ -1474,9 +1554,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 345.16,
-      "currentPrice": 203.25,
-      "returnPct": -41.1,
-      "spyReturnPct": -3.4
+      "currentPrice": 195.73,
+      "returnPct": -43.3,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "INSP",
@@ -1487,9 +1567,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 73.17,
-      "currentPrice": 56.61,
-      "returnPct": -22.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 59.2,
+      "returnPct": -19.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "KSPI",
@@ -1500,9 +1580,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 98.04,
-      "currentPrice": 90.79,
-      "returnPct": -7.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 89.71,
+      "returnPct": -8.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "LQDA",
@@ -1513,22 +1593,22 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 67.99,
-      "currentPrice": 60.91,
-      "returnPct": -10.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 62.72,
+      "returnPct": -7.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "META",
       "companyName": "Meta Platforms Inc",
       "sector": "Communication Services",
       "firstSeen": "2026-09-11",
-      "lastSeen": "2026-12-03",
-      "inList": false,
+      "lastSeen": "2026-12-04",
+      "inList": true,
       "daysTracked": 84,
       "entryPrice": 650.06,
-      "currentPrice": 627.51,
-      "returnPct": -3.5,
-      "spyReturnPct": -3.4
+      "currentPrice": 630.21,
+      "returnPct": -3.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "MGY",
@@ -1539,9 +1619,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 27.56,
-      "currentPrice": 22.73,
-      "returnPct": -17.5,
-      "spyReturnPct": -3.4
+      "currentPrice": 22.66,
+      "returnPct": -17.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "NBIX",
@@ -1552,9 +1632,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 156.3,
-      "currentPrice": 171.0,
-      "returnPct": 9.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 175.8,
+      "returnPct": 12.5,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "NVDA",
@@ -1565,22 +1645,22 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 219.9,
-      "currentPrice": 150.57,
-      "returnPct": -31.5,
-      "spyReturnPct": -3.4
+      "currentPrice": 139.03,
+      "returnPct": -36.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "OSCR",
       "companyName": "Oscar Health Inc",
       "sector": "Healthcare",
       "firstSeen": "2026-09-11",
-      "lastSeen": "2026-12-03",
-      "inList": false,
+      "lastSeen": "2026-12-04",
+      "inList": true,
       "daysTracked": 84,
       "entryPrice": 33.34,
-      "currentPrice": 25.64,
-      "returnPct": -23.1,
-      "spyReturnPct": -3.4
+      "currentPrice": 25.95,
+      "returnPct": -22.2,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "PATH",
@@ -1591,9 +1671,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 13.83,
-      "currentPrice": 11.41,
-      "returnPct": -17.5,
-      "spyReturnPct": -3.4
+      "currentPrice": 10.45,
+      "returnPct": -24.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "PCTY",
@@ -1604,9 +1684,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 142.16,
-      "currentPrice": 183.14,
-      "returnPct": 28.8,
-      "spyReturnPct": -3.4
+      "currentPrice": 185.92,
+      "returnPct": 30.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "PGNY",
@@ -1617,9 +1697,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 27.46,
-      "currentPrice": 36.78,
-      "returnPct": 33.9,
-      "spyReturnPct": -3.4
+      "currentPrice": 37.72,
+      "returnPct": 37.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "PGR",
@@ -1630,9 +1710,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 216.25,
-      "currentPrice": 235.83,
-      "returnPct": 9.1,
-      "spyReturnPct": -3.4
+      "currentPrice": 228.48,
+      "returnPct": 5.7,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "PLTR",
@@ -1643,9 +1723,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 167.45,
-      "currentPrice": 177.9,
-      "returnPct": 6.2,
-      "spyReturnPct": -3.4
+      "currentPrice": 179.0,
+      "returnPct": 6.9,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "RELY",
@@ -1656,9 +1736,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 22.2,
-      "currentPrice": 23.31,
-      "returnPct": 5.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 24.26,
+      "returnPct": 9.3,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "RNR",
@@ -1669,9 +1749,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 324.22,
-      "currentPrice": 326.27,
-      "returnPct": 0.6,
-      "spyReturnPct": -3.4
+      "currentPrice": 327.29,
+      "returnPct": 0.9,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "RSI",
@@ -1682,9 +1762,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 26.59,
-      "currentPrice": 12.91,
-      "returnPct": -51.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 12.97,
+      "returnPct": -51.2,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SEZL",
@@ -1695,9 +1775,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 119.25,
-      "currentPrice": 153.0,
-      "returnPct": 28.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 153.64,
+      "returnPct": 28.8,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SFBS",
@@ -1708,9 +1788,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 42.33,
-      "currentPrice": 37.27,
-      "returnPct": -12.0,
-      "spyReturnPct": -3.4
+      "currentPrice": 37.43,
+      "returnPct": -11.6,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SKHY",
@@ -1721,9 +1801,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 191.15,
-      "currentPrice": 140.42,
-      "returnPct": -26.5,
-      "spyReturnPct": -3.4
+      "currentPrice": 132.96,
+      "returnPct": -30.4,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SN",
@@ -1734,9 +1814,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 160.35,
-      "currentPrice": 258.92,
-      "returnPct": 61.5,
-      "spyReturnPct": -3.4
+      "currentPrice": 262.39,
+      "returnPct": 63.6,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SPNT",
@@ -1747,9 +1827,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 24.14,
-      "currentPrice": 26.29,
-      "returnPct": 8.9,
-      "spyReturnPct": -3.4
+      "currentPrice": 26.6,
+      "returnPct": 10.2,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SPOT",
@@ -1760,9 +1840,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 524.14,
-      "currentPrice": 631.3,
-      "returnPct": 20.4,
-      "spyReturnPct": -3.4
+      "currentPrice": 634.74,
+      "returnPct": 21.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "TOST",
@@ -1773,9 +1853,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 32.3,
-      "currentPrice": 35.63,
-      "returnPct": 10.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 35.55,
+      "returnPct": 10.1,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "TSM",
@@ -1786,9 +1866,9 @@
       "inList": false,
       "daysTracked": 84,
       "entryPrice": 433.55,
-      "currentPrice": 376.05,
-      "returnPct": -13.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 360.4,
+      "returnPct": -16.9,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "TXRH",
@@ -1799,9 +1879,9 @@
       "inList": true,
       "daysTracked": 84,
       "entryPrice": 180.54,
-      "currentPrice": 195.54,
-      "returnPct": 8.3,
-      "spyReturnPct": -3.4
+      "currentPrice": 193.45,
+      "returnPct": 7.2,
+      "spyReturnPct": -4.7
     },
     {
       "ticker": "SHOP",
@@ -1812,9 +1892,9 @@
       "inList": true,
       "daysTracked": 81,
       "entryPrice": 133.09,
-      "currentPrice": 137.0,
-      "returnPct": 2.9,
-      "spyReturnPct": -2.9
+      "currentPrice": 141.24,
+      "returnPct": 6.1,
+      "spyReturnPct": -4.3
     },
     {
       "ticker": "CRDO",
@@ -1825,9 +1905,9 @@
       "inList": false,
       "daysTracked": 77,
       "entryPrice": 175.89,
-      "currentPrice": 113.55,
-      "returnPct": -35.4,
-      "spyReturnPct": -3.0
+      "currentPrice": 103.97,
+      "returnPct": -40.9,
+      "spyReturnPct": -4.3
     },
     {
       "ticker": "ULTA",
@@ -1838,9 +1918,9 @@
       "inList": false,
       "daysTracked": 74,
       "entryPrice": 559.54,
-      "currentPrice": 636.45,
-      "returnPct": 13.7,
-      "spyReturnPct": -4.1
+      "currentPrice": 675.28,
+      "returnPct": 20.7,
+      "spyReturnPct": -5.5
     },
     {
       "ticker": "INOD",
@@ -1851,9 +1931,9 @@
       "inList": false,
       "daysTracked": 73,
       "entryPrice": 61.67,
-      "currentPrice": 34.27,
-      "returnPct": -44.4,
-      "spyReturnPct": -4.4
+      "currentPrice": 31.64,
+      "returnPct": -48.7,
+      "spyReturnPct": -5.7
     },
     {
       "ticker": "MPWR",
@@ -1864,9 +1944,9 @@
       "inList": true,
       "daysTracked": 73,
       "entryPrice": 1280.0,
-      "currentPrice": 1390.0,
-      "returnPct": 8.6,
-      "spyReturnPct": -4.4
+      "currentPrice": 1369.27,
+      "returnPct": 7.0,
+      "spyReturnPct": -5.7
     },
     {
       "ticker": "DOCS",
@@ -1877,9 +1957,9 @@
       "inList": false,
       "daysTracked": 65,
       "entryPrice": 27.97,
-      "currentPrice": 28.03,
-      "returnPct": 0.2,
-      "spyReturnPct": -3.9
+      "currentPrice": 29.09,
+      "returnPct": 4.0,
+      "spyReturnPct": -5.2
     },
     {
       "ticker": "UTHR",
@@ -1890,9 +1970,9 @@
       "inList": true,
       "daysTracked": 65,
       "entryPrice": 544.21,
-      "currentPrice": 564.75,
-      "returnPct": 3.8,
-      "spyReturnPct": -3.9
+      "currentPrice": 562.17,
+      "returnPct": 3.3,
+      "spyReturnPct": -5.2
     },
     {
       "ticker": "MU",
@@ -1903,9 +1983,9 @@
       "inList": false,
       "daysTracked": 64,
       "entryPrice": 1055.26,
-      "currentPrice": 761.1,
-      "returnPct": -27.9,
-      "spyReturnPct": -3.0
+      "currentPrice": 729.57,
+      "returnPct": -30.9,
+      "spyReturnPct": -4.3
     },
     {
       "ticker": "ECG",
@@ -1916,9 +1996,9 @@
       "inList": false,
       "daysTracked": 63,
       "entryPrice": 124.84,
-      "currentPrice": 93.81,
-      "returnPct": -24.9,
-      "spyReturnPct": -4.0
+      "currentPrice": 88.73,
+      "returnPct": -28.9,
+      "spyReturnPct": -5.3
     },
     {
       "ticker": "RMBS",
@@ -1929,9 +2009,9 @@
       "inList": false,
       "daysTracked": 63,
       "entryPrice": 113.02,
-      "currentPrice": 84.07,
-      "returnPct": -25.6,
-      "spyReturnPct": -4.0
+      "currentPrice": 78.33,
+      "returnPct": -30.7,
+      "spyReturnPct": -5.3
     },
     {
       "ticker": "AVGO",
@@ -1942,9 +2022,9 @@
       "inList": false,
       "daysTracked": 59,
       "entryPrice": 378.2,
-      "currentPrice": 344.08,
-      "returnPct": -9.0,
-      "spyReturnPct": -5.3
+      "currentPrice": 317.1,
+      "returnPct": -16.2,
+      "spyReturnPct": -6.6
     },
     {
       "ticker": "GCT",
@@ -1955,9 +2035,9 @@
       "inList": true,
       "daysTracked": 57,
       "entryPrice": 57.21,
-      "currentPrice": 69.91,
-      "returnPct": 22.2,
-      "spyReturnPct": -4.4
+      "currentPrice": 72.14,
+      "returnPct": 26.1,
+      "spyReturnPct": -5.7
     },
     {
       "ticker": "PARR",
@@ -1968,9 +2048,9 @@
       "inList": false,
       "daysTracked": 55,
       "entryPrice": 81.89,
-      "currentPrice": 65.09,
-      "returnPct": -20.5,
-      "spyReturnPct": -5.1
+      "currentPrice": 65.64,
+      "returnPct": -19.8,
+      "spyReturnPct": -6.4
     },
     {
       "ticker": "NRIX",
@@ -1981,9 +2061,9 @@
       "inList": false,
       "daysTracked": 51,
       "entryPrice": 22.98,
-      "currentPrice": 15.36,
-      "returnPct": -33.2,
-      "spyReturnPct": -4.4
+      "currentPrice": 15.48,
+      "returnPct": -32.6,
+      "spyReturnPct": -5.7
     },
     {
       "ticker": "ADMA",
@@ -1994,9 +2074,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 13.65,
-      "currentPrice": 13.14,
-      "returnPct": -3.7,
-      "spyReturnPct": -0.2
+      "currentPrice": 13.07,
+      "returnPct": -4.2,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "ATAT",
@@ -2007,9 +2087,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 38.72,
-      "currentPrice": 39.85,
-      "returnPct": 2.9,
-      "spyReturnPct": -0.2
+      "currentPrice": 39.96,
+      "returnPct": 3.2,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "DINO",
@@ -2020,9 +2100,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 99.58,
-      "currentPrice": 91.39,
-      "returnPct": -8.2,
-      "spyReturnPct": -0.2
+      "currentPrice": 89.99,
+      "returnPct": -9.6,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "EQNR",
@@ -2033,9 +2113,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 41.13,
-      "currentPrice": 39.44,
-      "returnPct": -4.1,
-      "spyReturnPct": -0.2
+      "currentPrice": 39.49,
+      "returnPct": -4.0,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "IMAX",
@@ -2046,9 +2126,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 46.82,
-      "currentPrice": 49.31,
-      "returnPct": 5.3,
-      "spyReturnPct": -0.2
+      "currentPrice": 50.68,
+      "returnPct": 8.2,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "ISRG",
@@ -2059,9 +2139,9 @@
       "inList": false,
       "daysTracked": 18,
       "entryPrice": 438.7,
-      "currentPrice": 419.0,
-      "returnPct": -4.5,
-      "spyReturnPct": -0.2
+      "currentPrice": 423.76,
+      "returnPct": -3.4,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "PSX",
@@ -2072,9 +2152,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 260.03,
-      "currentPrice": 255.66,
-      "returnPct": -1.7,
-      "spyReturnPct": -0.2
+      "currentPrice": 248.46,
+      "returnPct": -4.4,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "ROKU",
@@ -2087,7 +2167,7 @@
       "entryPrice": 160.52,
       "currentPrice": null,
       "returnPct": null,
-      "spyReturnPct": -0.2
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "SPGI",
@@ -2098,9 +2178,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 469.9,
-      "currentPrice": 463.87,
-      "returnPct": -1.3,
-      "spyReturnPct": -0.2
+      "currentPrice": 469.98,
+      "returnPct": 0.0,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "YOU",
@@ -2111,9 +2191,9 @@
       "inList": true,
       "daysTracked": 18,
       "entryPrice": 56.24,
-      "currentPrice": 54.25,
-      "returnPct": -3.5,
-      "spyReturnPct": -0.2
+      "currentPrice": 56.19,
+      "returnPct": -0.1,
+      "spyReturnPct": -1.6
     },
     {
       "ticker": "IMO",
@@ -2124,9 +2204,9 @@
       "inList": false,
       "daysTracked": 17,
       "entryPrice": 126.3,
-      "currentPrice": 124.03,
-      "returnPct": -1.8,
-      "spyReturnPct": 1.1
+      "currentPrice": 122.57,
+      "returnPct": -3.0,
+      "spyReturnPct": -0.3
     },
     {
       "ticker": "ESTC",
@@ -2137,9 +2217,9 @@
       "inList": true,
       "daysTracked": 13,
       "entryPrice": 74.79,
-      "currentPrice": 80.94,
-      "returnPct": 8.2,
-      "spyReturnPct": 7.2
+      "currentPrice": 80.18,
+      "returnPct": 7.2,
+      "spyReturnPct": 5.7
     },
     {
       "ticker": "P",
@@ -2150,9 +2230,9 @@
       "inList": true,
       "daysTracked": 13,
       "entryPrice": 92.05,
-      "currentPrice": 113.0,
-      "returnPct": 22.8,
-      "spyReturnPct": 7.2
+      "currentPrice": 113.85,
+      "returnPct": 23.7,
+      "spyReturnPct": 5.7
     },
     {
       "ticker": "FIVE",
@@ -2163,9 +2243,9 @@
       "inList": false,
       "daysTracked": 1,
       "entryPrice": 224.39,
-      "currentPrice": 213.97,
-      "returnPct": -4.6,
-      "spyReturnPct": 0.0
+      "currentPrice": 208.34,
+      "returnPct": -7.2,
+      "spyReturnPct": -1.3
     },
     {
       "ticker": "NLST",
@@ -2176,8 +2256,21 @@
       "inList": true,
       "daysTracked": 1,
       "entryPrice": 5.72,
-      "currentPrice": 5.39,
-      "returnPct": -5.8,
+      "currentPrice": 5.53,
+      "returnPct": -3.3,
+      "spyReturnPct": -1.3
+    },
+    {
+      "ticker": "ETON",
+      "companyName": "Eton Pharmaceuticals Inc",
+      "sector": "Healthcare",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "inList": true,
+      "daysTracked": 0,
+      "entryPrice": 71.37,
+      "currentPrice": 71.37,
+      "returnPct": 0.0,
       "spyReturnPct": 0.0
     }
   ]
