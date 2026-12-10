@@ -12,9 +12,9 @@
   ]
  },
  "meta": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "cautionAt": 2,
-  "generatedAt": "2026-12-09 06:13",
+  "generatedAt": "2026-12-10 00:26",
   "tested": [
    "DILUTION",
    "LOSS",
@@ -52,7 +52,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8144663033014837,
+      "beta": 0.8115235597762483,
       "maxDay21": 0.04249040713248742
      }
     },
@@ -92,7 +92,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4523370303659435,
+      "beta": 1.4503421958683014,
       "maxDay21": 0.06802889283761848
      }
     },
@@ -132,7 +132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.3211620491539806,
+      "beta": 2.3229905138574076,
       "maxDay21": 0.08668732600240858
      }
     },
@@ -172,7 +172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9480402511402515,
+      "beta": 0.9456691917496931,
       "maxDay21": 0.040720360233298614
      }
     },
@@ -212,7 +212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5939430407071504,
+      "beta": 0.5791617952776527,
       "maxDay21": 0.051456029114650415
      }
     },
@@ -220,46 +220,6 @@
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.22489999
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "ACN": {
-   "asOf": "2026-12-03",
-   "companyName": "Accenture plc",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.12543631653705334
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.042329488340870025
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 11620598000.0,
-      "operatingIncome": 11405960000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": -0.030620271387571965,
-      "maxDay21": 0.06061251631652831
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.038399998
     }
    },
    "known": 4,
@@ -292,7 +252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.08087893685981722,
+      "beta": -0.0842873448329144,
       "maxDay21": 0.041041791709401254
      }
     },
@@ -332,7 +292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.14636316072911998,
+      "beta": -0.1482502963593474,
       "maxDay21": 0.028731334991322743
      }
     },
@@ -372,8 +332,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.354860696388323,
-      "maxDay21": 0.08148680214250192
+      "beta": 1.3568066538781227,
+      "maxDay21": 0.07033952655457498
      }
     },
     "SHORT": {
@@ -412,14 +372,94 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4044309073365977,
-      "maxDay21": 0.007099457498574102
+      "beta": 0.4017369224058561,
+      "maxDay21": 0.006066679864464408
      }
     },
     "SHORT": {
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.026099999
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "AEM": {
+   "asOf": "2026-12-10",
+   "companyName": "Agnico Eagle Mines Limited",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.14954047781610025
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.0033542077618098354
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 4261981000.0,
+      "operatingIncome": 6327961000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.4662049137185171,
+      "maxDay21": 0.07506214154129998
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0137
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "AER": {
+   "asOf": "2026-12-10",
+   "companyName": "AerCap Holdings N.V.",
+   "count": 1,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.003216792323885276
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.12871765117022693
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": -681174000.0,
+      "operatingIncome": 2694068000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.8168174952900048,
+      "maxDay21": 0.028155344500484514
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0119
     }
    },
    "known": 4,
@@ -452,7 +492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7230274873938815,
+      "beta": 0.7227807936795707,
       "maxDay21": 0.07935131176097965
      }
     },
@@ -492,7 +532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4614918413249722,
+      "beta": 0.4613985882021286,
       "maxDay21": 0.030771711114333744
      }
     },
@@ -532,7 +572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.35832026559718066,
+      "beta": 0.35879987051681017,
       "maxDay21": 0.028465895290518572
      }
     },
@@ -572,7 +612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8046720874721864,
+      "beta": 1.809147031319762,
       "maxDay21": 0.11284045501398454
      }
     },
@@ -612,7 +652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.46036281652448435,
+      "beta": 0.4564648389727249,
       "maxDay21": 0.055451615496736606
      }
     },
@@ -652,7 +692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0419302348362323,
+      "beta": 1.0367434447479176,
       "maxDay21": 0.06864160395890595
      }
     },
@@ -692,7 +732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0739259339397593,
+      "beta": 1.0730404542044099,
       "maxDay21": 0.10914284842354904
      }
     },
@@ -732,7 +772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6406552044766556,
+      "beta": 0.6367601735293407,
       "maxDay21": 0.06525735576092462
      }
     },
@@ -772,8 +812,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.394538729937693,
-      "maxDay21": 0.08998826020237183
+      "beta": 2.3959901751197696,
+      "maxDay21": 0.07456213400857492
      }
     },
     "SHORT": {
@@ -812,7 +852,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9261212780892362,
+      "beta": 0.9275127241987617,
       "maxDay21": 0.19686728199405268
      }
     },
@@ -852,8 +892,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6104492188053687,
-      "maxDay21": 0.042372969037283825
+      "beta": 0.6080999434176105,
+      "maxDay21": 0.027894817159522134
      }
     },
     "SHORT": {
@@ -892,7 +932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.28656562725394924,
+      "beta": 0.2846693092134494,
       "maxDay21": 0.04734568267435035
      }
     },
@@ -932,7 +972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4010661734996651,
+      "beta": 0.40812328853164975,
       "maxDay21": 0.056978463882046304
      }
     },
@@ -972,7 +1012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.20294253796948433,
+      "beta": 0.19912975120763501,
       "maxDay21": 0.04097313367552857
      }
     },
@@ -1012,7 +1052,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5130079438087137,
+      "beta": 0.5130091937308435,
       "maxDay21": 0.1610186768389037
      }
     },
@@ -1020,46 +1060,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.028800001
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "ARMK": {
-   "asOf": "2026-12-09",
-   "companyName": "Aramark",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.04972696475430616
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.0039421386186874185
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 431795000.0,
-      "operatingIncome": 791846000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.6950439823516047,
-      "maxDay21": 0.05404905411900529
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0295
     }
    },
    "known": 4,
@@ -1092,7 +1092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.0674424673246107,
+      "beta": 0.0632178885544617,
       "maxDay21": 0.0035175726716616396
      }
     },
@@ -1132,7 +1132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5248155996603514,
+      "beta": 0.525981532044927,
       "maxDay21": 0.051398748517244464
      }
     },
@@ -1172,7 +1172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.43152881663376647,
+      "beta": 0.4283359414770712,
       "maxDay21": 0.043828017536097885
      }
     },
@@ -1212,7 +1212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1769161223590971,
+      "beta": 1.176359771213034,
       "maxDay21": 0.10519125175809263
      }
     },
@@ -1252,7 +1252,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.0221730854094115,
+      "beta": 2.02218789958163,
       "maxDay21": 0.14712567775048924
      }
     },
@@ -1266,7 +1266,7 @@
    "level": "caution"
   },
   "ATI": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "ATI Inc.",
    "count": 0,
    "flags": {
@@ -1292,7 +1292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6540878183634637,
+      "beta": 1.6535595644682315,
       "maxDay21": 0.0745168833519061
      }
     },
@@ -1332,7 +1332,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3498860417685523,
+      "beta": 0.34607663020463875,
       "maxDay21": 0.23888150701513444
      }
     },
@@ -1372,7 +1372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.48493625879748115,
+      "beta": 0.4831250020906201,
       "maxDay21": 0.053133517346564574
      }
     },
@@ -1412,7 +1412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6720375643692681,
+      "beta": 0.6728763850899272,
       "maxDay21": 0.04590707561993845
      }
     },
@@ -1424,46 +1424,6 @@
    },
    "known": 4,
    "level": "caution"
-  },
-  "AVTR": {
-   "asOf": "2026-12-07",
-   "companyName": "Avantor, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.0263981179578191
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": 0.001762632197414904
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 495000000.0,
-      "operatingIncome": 543900000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.7853550254659761,
-      "maxDay21": 0.05053908303829835
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.048800003
-    }
-   },
-   "known": 4,
-   "level": "clean"
   },
   "AXGN": {
    "asOf": "2026-12-07",
@@ -1492,7 +1452,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0076450583013978,
+      "beta": 0.9958445667065727,
       "maxDay21": 0.15209278387299796
      }
     },
@@ -1532,7 +1492,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.5865400076091096,
+      "beta": 2.5832358618022417,
       "maxDay21": 0.15005032480628788
      }
     },
@@ -1545,48 +1505,8 @@
    "known": 4,
    "level": "veto"
   },
-  "AZTA": {
-   "asOf": "2026-12-07",
-   "companyName": "Azenta, Inc.",
-   "count": 2,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.1705195520256052
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.08944725960863631
-    },
-    "LOSS": {
-     "on": true,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 27427000.0,
-      "operatingIncome": -20480000.0
-     }
-    },
-    "LOTTO": {
-     "on": true,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 1.5096550092379946,
-      "maxDay21": 0.20800400392438867
-     }
-    },
-    "SHORT": {
-     "on": true,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.19569999
-    }
-   },
-   "known": 4,
-   "level": "caution"
-  },
   "BAH": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Booz Allen Hamilton Holding Cor",
    "count": 0,
    "flags": {
@@ -1612,7 +1532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.06687289812767667,
+      "beta": 0.07212583698744503,
       "maxDay21": 0.11343247301449266
      }
     },
@@ -1652,7 +1572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.928424315066724,
+      "beta": 1.931339768909239,
       "maxDay21": 0.08593751309672393
      }
     },
@@ -1692,8 +1612,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.47941799268945445,
-      "maxDay21": 0.06674698092145914
+      "beta": 0.47610184659273036,
+      "maxDay21": 0.0297128990450084
      }
     },
     "SHORT": {
@@ -1732,7 +1652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.19978509203213943,
+      "beta": 0.1968964944532628,
       "maxDay21": 0.021165974317299607
      }
     },
@@ -1772,7 +1692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9128733189027649,
+      "beta": 0.9110825606911912,
       "maxDay21": 0.05395681067529745
      }
     },
@@ -1784,6 +1704,46 @@
    },
    "known": 4,
    "level": "clean"
+  },
+  "BHVN": {
+   "asOf": "2026-12-07",
+   "companyName": "Biohaven Ltd.",
+   "count": 2,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": -0.26606752971434233
+    },
+    "DILUTION": {
+     "on": true,
+     "rule": "shares +10% in a year",
+     "value": 0.31172203106975105
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": -610153000.0,
+      "operatingIncome": -745378000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.22410232395695,
+      "maxDay21": 0.07587857624046968
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.1412
+    }
+   },
+   "known": 4,
+   "level": "caution"
   },
   "BIIB": {
    "asOf": "2026-12-07",
@@ -1812,7 +1772,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.36626692656939486,
+      "beta": 0.36545441135142087,
       "maxDay21": 0.18708354473045596
      }
     },
@@ -1852,7 +1812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9751077869708866,
+      "beta": 0.9782002845450984,
       "maxDay21": 0.12580246487820945
      }
     },
@@ -1892,7 +1852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3335024786772972,
+      "beta": 0.3316660503230197,
       "maxDay21": 0.06769401903326133
      }
     },
@@ -1932,7 +1892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.1547866791395396,
+      "beta": 0.15253961560705723,
       "maxDay21": 0.08473840380430664
      }
     },
@@ -1940,46 +1900,6 @@
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.16209999
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "BRBR": {
-   "asOf": "2026-12-07",
-   "companyName": "BellRing Brands, Inc.",
-   "count": 1,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.1008501594048884
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.03743216887417222
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 116600000.0,
-      "operatingIncome": 277700000.0
-     }
-    },
-    "LOTTO": {
-     "on": true,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.08080754373841788,
-      "maxDay21": 0.24069024191104904
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.1369
     }
    },
    "known": 4,
@@ -2012,8 +1932,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5868019086992111,
-      "maxDay21": 0.0063332804046527524
+      "beta": 0.585304123987658,
+      "maxDay21": 0.005190265031527863
      }
     },
     "SHORT": {
@@ -2052,7 +1972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9702556896929362,
+      "beta": 0.9648480395015883,
       "maxDay21": 0.048300741347643505
      }
     },
@@ -2092,8 +2012,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.01862140739088246,
-      "maxDay21": 0.005315884492682832
+      "beta": -0.032212559612826076,
+      "maxDay21": 0.0037289910113973423
      }
     },
     "SHORT": {
@@ -2132,7 +2052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.40600089311049686,
+      "beta": 0.4054390853914769,
       "maxDay21": 0.05300998659029266
      }
     },
@@ -2172,7 +2092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5968175006357458,
+      "beta": 0.5961470032914291,
       "maxDay21": 0.07225798529331295
      }
     },
@@ -2212,7 +2132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3323410380298114,
+      "beta": 0.333387172395086,
       "maxDay21": 0.009959121071491106
      }
     },
@@ -2252,8 +2172,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.824808233248198,
-      "maxDay21": 0.07205126765155323
+      "beta": 1.8242402387411796,
+      "maxDay21": 0.07168178067448472
      }
     },
     "SHORT": {
@@ -2292,7 +2212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.41162939275494975,
+      "beta": -0.41199817894874413,
       "maxDay21": 0.034100527932813485
      }
     },
@@ -2332,7 +2252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.222780938558039,
+      "beta": 1.225133571282815,
       "maxDay21": 0.1006957467068137
      }
     },
@@ -2372,7 +2292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9085313985440778,
+      "beta": 0.9083987714157649,
       "maxDay21": 0.0702837623086281
      }
     },
@@ -2412,7 +2332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8720266409706924,
+      "beta": 0.8701605036660833,
       "maxDay21": 0.13951608925448
      }
     },
@@ -2452,8 +2372,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5329420342569142,
-      "maxDay21": 0.033728438982597364
+      "beta": 0.5320259200579837,
+      "maxDay21": 0.03068083746037975
      }
     },
     "SHORT": {
@@ -2492,7 +2412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.43905175645215616,
+      "beta": 0.4373562031311035,
       "maxDay21": 0.035268655970029705
      }
     },
@@ -2532,7 +2452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.539290116857967,
+      "beta": 1.5386061039969794,
       "maxDay21": 0.05372442823233037
      }
     },
@@ -2572,7 +2492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5999197158544992,
+      "beta": 0.5987781487683074,
       "maxDay21": 0.0640212177906585
      }
     },
@@ -2584,6 +2504,46 @@
    },
    "known": 4,
    "level": "veto"
+  },
+  "CNC": {
+   "asOf": "2026-12-10",
+   "companyName": "Centene Corporation",
+   "count": 1,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": -0.0691127418278853
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.008368504578479485
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 4321000000.0,
+      "operatingIncome": -312000000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.3478902460929336,
+      "maxDay21": 0.04910902434201958
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0222
+    }
+   },
+   "known": 4,
+   "level": "clean"
   },
   "CNK": {
    "asOf": "2026-12-07",
@@ -2612,8 +2572,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.26514688296772954,
-      "maxDay21": 0.0511567095523191
+      "beta": 0.27544184739038996,
+      "maxDay21": 0.02980657211667448
      }
     },
     "SHORT": {
@@ -2652,7 +2612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.36351375660212665,
+      "beta": -0.36635116752733954,
       "maxDay21": 0.023776796088740726
      }
     },
@@ -2692,7 +2652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4192616509235067,
+      "beta": 0.4175745829208866,
       "maxDay21": 0.03731339632150399
      }
     },
@@ -2732,7 +2692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.23066931802013751,
+      "beta": 0.22572641893229956,
       "maxDay21": 0.04488773517821332
      }
     },
@@ -2772,7 +2732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.49870889521612805,
+      "beta": 0.495349824964031,
       "maxDay21": 0.031021718356277983
      }
     },
@@ -2812,7 +2772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7498873984194165,
+      "beta": 0.7516926140242597,
       "maxDay21": 0.060085883900585335
      }
     },
@@ -2852,7 +2812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2700076990001163,
+      "beta": 1.2723945576295983,
       "maxDay21": 0.07616442441957672
      }
     },
@@ -2892,8 +2852,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8416120149389068,
-      "maxDay21": 0.055116522346549734
+      "beta": 0.8358265056714244,
+      "maxDay21": 0.04360017927714899
      }
     },
     "SHORT": {
@@ -2932,7 +2892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2400771840915907,
+      "beta": 1.2406243435349606,
       "maxDay21": 0.13529778523380354
      }
     },
@@ -2946,7 +2906,7 @@
    "level": "clean"
   },
   "CSTM": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Constellium SE",
    "count": 0,
    "flags": {
@@ -2972,7 +2932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8233072583160865,
+      "beta": 1.82197908627444,
       "maxDay21": 0.07607053903593086
      }
     },
@@ -3012,7 +2972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6113237413003312,
+      "beta": 1.6099351149673844,
       "maxDay21": 0.08027520502630092
      }
     },
@@ -3052,7 +3012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9392802837142237,
+      "beta": 0.9396143731816701,
       "maxDay21": 0.07511247116705522
      }
     },
@@ -3092,7 +3052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.32557866535507696,
+      "beta": 0.3250192490668147,
       "maxDay21": 0.059001013522737455
      }
     },
@@ -3105,41 +3065,41 @@
    "known": 4,
    "level": "clean"
   },
-  "DBX": {
-   "asOf": "2026-12-09",
-   "companyName": "Dropbox, Inc.",
+  "DEO": {
+   "asOf": "2026-12-10",
+   "companyName": "Diageo plc",
    "count": 0,
    "flags": {
     "ASSET_BLOAT": {
      "on": false,
      "rule": "assets +50% in a year",
-     "value": -0.14444243955250813
+     "value": -0.05022099671546165
     },
     "DILUTION": {
      "on": false,
      "rule": "shares +10% in a year",
-     "value": -0.17911456573166606
+     "value": 0.0010162368780219921
     },
     "LOSS": {
      "on": false,
      "rule": "operating loss or negative free cash flow",
      "value": {
-      "freeCashFlow": 930400000.0,
-      "operatingIncome": 687800000.0
+      "freeCashFlow": 3195000000.0,
+      "operatingIncome": 3156000000.0
      }
     },
     "LOTTO": {
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.13044773325634496,
-      "maxDay21": 0.04305511916963578
+      "beta": 0.06003986354537633,
+      "maxDay21": 0.03537878274936368
      }
     },
     "SHORT": {
-     "on": true,
+     "on": false,
      "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.383
+     "value": 0.0064999997
     }
    },
    "known": 4,
@@ -3172,7 +3132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0486752996101893,
+      "beta": 1.0564295655896316,
       "maxDay21": 0.0988748593956299
      }
     },
@@ -3212,7 +3172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.03538347367089533,
+      "beta": -0.036293485095659495,
       "maxDay21": 0.021999650700318174
      }
     },
@@ -3252,7 +3212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3509809380890532,
+      "beta": 0.3508015473985448,
       "maxDay21": 0.041363629427823234
      }
     },
@@ -3292,7 +3252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.00972722208231183,
+      "beta": -0.012064576255019598,
       "maxDay21": 0.032254420695354113
      }
     },
@@ -3332,7 +3292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5263509469255343,
+      "beta": 0.529688581272845,
       "maxDay21": 0.04634853818872675
      }
     },
@@ -3345,45 +3305,45 @@
    "known": 4,
    "level": "clean"
   },
-  "DLTR": {
-   "asOf": "2026-12-03",
-   "companyName": "Dollar Tree, Inc.",
-   "count": 0,
+  "DNTH": {
+   "asOf": "2026-12-10",
+   "companyName": "Dianthus Therapeutics, Inc.",
+   "count": 3,
    "flags": {
     "ASSET_BLOAT": {
      "on": false,
      "rule": "assets +50% in a year",
-     "value": -0.27771937352499465
+     "value": 0.41954717546148745
     },
     "DILUTION": {
-     "on": false,
+     "on": true,
      "rule": "shares +10% in a year",
-     "value": -0.07705488991441234
+     "value": 0.38912474075087267
     },
     "LOSS": {
-     "on": false,
+     "on": true,
      "rule": "operating loss or negative free cash flow",
      "value": {
-      "freeCashFlow": 1400000000.0,
-      "operatingIncome": 1653100000.0
+      "freeCashFlow": -129273000.0,
+      "operatingIncome": -177933000.0
      }
     },
     "LOTTO": {
-     "on": false,
+     "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5412253785446156,
-      "maxDay21": 0.11178998641737481
+      "beta": 0.9387520210776956,
+      "maxDay21": 0.20964361533774634
      }
     },
     "SHORT": {
-     "on": false,
+     "on": true,
      "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0677
+     "value": 0.1851
     }
    },
    "known": 4,
-   "level": "clean"
+   "level": "veto"
   },
   "DOCU": {
    "asOf": "2026-12-07",
@@ -3412,7 +3372,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2836156315596315,
+      "beta": 0.2838318063583983,
       "maxDay21": 0.15067775514417292
      }
     },
@@ -3452,7 +3412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5141353024920361,
+      "beta": 0.5127132504334987,
       "maxDay21": 0.03443434578744009
      }
     },
@@ -3492,7 +3452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3632435365529714,
+      "beta": 0.3657315326813439,
       "maxDay21": 0.04542275328232903
      }
     },
@@ -3532,7 +3492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6492180080933782,
+      "beta": 0.6496366991539657,
       "maxDay21": 0.051158396105936754
      }
     },
@@ -3572,7 +3532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.024416634466109807,
+      "beta": 0.022302154035519123,
       "maxDay21": 0.1158906284796819
      }
     },
@@ -3612,7 +3572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2394433687230444,
+      "beta": 1.2322120777442946,
       "maxDay21": 0.04367035241648476
      }
     },
@@ -3652,7 +3612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9196535345225574,
+      "beta": 0.9107723837607312,
       "maxDay21": 0.08520903982088712
      }
     },
@@ -3692,7 +3652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.5546591316796917,
+      "beta": -0.5571599466211189,
       "maxDay21": 0.02075053549172101
      }
     },
@@ -3700,46 +3660,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0359
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "EPAM": {
-   "asOf": "2026-12-07",
-   "companyName": "EPAM Systems, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.03192587348670339
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.04563118746593042
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 612691000.0,
-      "operatingIncome": 520003000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": -0.19310543271020064,
-      "maxDay21": 0.04667766690187625
-     }
-    },
-    "SHORT": {
-     "on": true,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.1616
     }
    },
    "known": 4,
@@ -3772,7 +3692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.7716353363705053,
+      "beta": -0.7717946460853541,
       "maxDay21": 0.034599468406949496
      }
     },
@@ -3812,7 +3732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4596854954895195,
+      "beta": 1.4625945090733883,
       "maxDay21": 0.1396687928316649
      }
     },
@@ -3852,7 +3772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.37344418166213,
+      "beta": 1.375519676456865,
       "maxDay21": 0.08904928401106815
      }
     },
@@ -3860,46 +3780,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.047199998
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "ETSY": {
-   "asOf": "2026-12-03",
-   "companyName": "Etsy, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.1693585277746299
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.10603464160678089
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 638750000.0,
-      "operatingIncome": 367913000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.9238929869762378,
-      "maxDay21": 0.038657183864722944
-     }
-    },
-    "SHORT": {
-     "on": true,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.1975
     }
    },
    "known": 4,
@@ -3932,7 +3812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1045288424376905,
+      "beta": 1.1046499269996168,
       "maxDay21": 0.0991414844901577
      }
     },
@@ -3972,7 +3852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6229158541042583,
+      "beta": 0.6157109003973359,
       "maxDay21": 0.03388523185014414
      }
     },
@@ -4012,7 +3892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.036435170751635534,
+      "beta": -0.03905731936249714,
       "maxDay21": 0.03259828788491692
      }
     },
@@ -4052,7 +3932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.23921547427377987,
+      "beta": 0.23669251376127143,
       "maxDay21": 0.026616831060291668
      }
     },
@@ -4092,7 +3972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.707700893211848,
+      "beta": 1.7122797542139605,
       "maxDay21": 0.09445435841092964
      }
     },
@@ -4132,7 +4012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2772858829937377,
+      "beta": 0.27520012568027546,
       "maxDay21": 0.043083936317908744
      }
     },
@@ -4172,7 +4052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.323804374366922,
+      "beta": -0.3286258170264448,
       "maxDay21": 0.025307849104764912
      }
     },
@@ -4212,7 +4092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.007235100035678438,
+      "beta": 0.004957057342627841,
       "maxDay21": 0.03202864284266704
      }
     },
@@ -4252,8 +4132,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9653607080839317,
-      "maxDay21": 0.0887992056499094
+      "beta": 0.9653571185830974,
+      "maxDay21": 0.08189660251684172
      }
     },
     "SHORT": {
@@ -4292,7 +4172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2037924747259008,
+      "beta": 1.2025085722908555,
       "maxDay21": 0.054467241902835806
      }
     },
@@ -4332,7 +4212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.47085214769975914,
+      "beta": 0.47071613997879985,
       "maxDay21": 0.043667231450284394
      }
     },
@@ -4372,7 +4252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.7131713804720186,
+      "beta": 1.7125387930172942,
       "maxDay21": 0.08829684980044883
      }
     },
@@ -4412,7 +4292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.46553938084649177,
+      "beta": 0.4651352871011497,
       "maxDay21": 0.048841072542563646
      }
     },
@@ -4452,8 +4332,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6046970619962482,
-      "maxDay21": 0.03749106145163594
+      "beta": 0.601880693430006,
+      "maxDay21": 0.026380763648590877
      }
     },
     "SHORT": {
@@ -4492,7 +4372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0348679671571044,
+      "beta": 1.0286187088965784,
       "maxDay21": 0.11323055944146887
      }
     },
@@ -4500,6 +4380,46 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0216
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "FTRE": {
+   "asOf": "2026-12-10",
+   "companyName": "Fortrea Holdings Inc.",
+   "count": 1,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": -0.24125502905677243
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.03790412486064665
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 88300000.0,
+      "operatingIncome": -30600000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.6040246215679475,
+      "maxDay21": 0.09865229104969164
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.1157
     }
    },
    "known": 4,
@@ -4532,7 +4452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.57665608248121,
+      "beta": 1.5746425507959392,
       "maxDay21": 0.14424081652203324
      }
     },
@@ -4572,8 +4492,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8725668356956297,
-      "maxDay21": 0.08417266966930015
+      "beta": 0.8697119446805056,
+      "maxDay21": 0.059721339776383386
      }
     },
     "SHORT": {
@@ -4612,7 +4532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2274661097587385,
+      "beta": 1.2305497035837178,
       "maxDay21": 0.06419382302034271
      }
     },
@@ -4652,7 +4572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.34524279387396406,
+      "beta": 0.34511106797543567,
       "maxDay21": 0.04513744717474921
      }
     },
@@ -4692,8 +4612,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9178302886533672,
-      "maxDay21": 0.06385634150530617
+      "beta": 0.9170155544825146,
+      "maxDay21": 0.05174665587472704
      }
     },
     "SHORT": {
@@ -4732,7 +4652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9603563074717915,
+      "beta": 0.9519084290762843,
       "maxDay21": 0.04935441308499233
      }
     },
@@ -4772,7 +4692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8653663493727161,
+      "beta": 0.8663827753124792,
       "maxDay21": 0.06394586501725197
      }
     },
@@ -4812,8 +4732,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.512736442933217,
-      "maxDay21": 0.054677200725948394
+      "beta": 2.511739444860613,
+      "maxDay21": 0.04332496777589734
      }
     },
     "SHORT": {
@@ -4852,8 +4772,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5482311476570675,
-      "maxDay21": 0.10922390032508167
+      "beta": 0.542380723287023,
+      "maxDay21": 0.0650115765189927
      }
     },
     "SHORT": {
@@ -4892,7 +4812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8534798609324485,
+      "beta": 0.8595248989327653,
       "maxDay21": 0.1290729331309306
      }
     },
@@ -4932,7 +4852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.19718812089730134,
+      "beta": 0.19555601687435173,
       "maxDay21": 0.03938158077948817
      }
     },
@@ -4972,7 +4892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.12372848787726094,
+      "beta": 0.12200580445095624,
       "maxDay21": 0.035164800154935394
      }
     },
@@ -4980,6 +4900,46 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0557
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "HALO": {
+   "asOf": "2026-12-10",
+   "companyName": "Halozyme Therapeutics, Inc.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.22381931080404582
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.04349591515210571
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 356817000.0,
+      "operatingIncome": 802593000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.551850278639963,
+      "maxDay21": 0.029775602256563616
+     }
+    },
+    "SHORT": {
+     "on": true,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.17
     }
    },
    "known": 4,
@@ -5012,7 +4972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5848596801207935,
+      "beta": 0.5851757039514172,
       "maxDay21": 0.02722523898070328
      }
     },
@@ -5052,7 +5012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.04226551480535336,
+      "beta": -0.04514663273409312,
       "maxDay21": 0.023417713993196587
      }
     },
@@ -5092,7 +5052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1045905401746952,
+      "beta": 1.1013943015497976,
       "maxDay21": 0.09216715490380945
      }
     },
@@ -5104,46 +5064,6 @@
    },
    "known": 4,
    "level": "clean"
-  },
-  "HNI": {
-   "asOf": "2026-12-09",
-   "companyName": "HNI Corporation",
-   "count": 2,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": true,
-     "rule": "assets +50% in a year",
-     "value": 1.605194389632553
-    },
-    "DILUTION": {
-     "on": true,
-     "rule": "shares +10% in a year",
-     "value": 0.5105932203389831
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 208500000.0,
-      "operatingIncome": 239100000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.7443750607306941,
-      "maxDay21": 0.0526873378478514
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.051599998
-    }
-   },
-   "known": 4,
-   "level": "caution"
   },
   "HOG": {
    "asOf": "2026-12-08",
@@ -5172,8 +5092,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7146989936699709,
-      "maxDay21": 0.047152508350344347
+      "beta": 0.7095270674402915,
+      "maxDay21": 0.0365928231844439
      }
     },
     "SHORT": {
@@ -5212,7 +5132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.4523537222452685,
+      "beta": 2.4562812575865993,
       "maxDay21": 0.1737961534312087
      }
     },
@@ -5252,7 +5172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.18116136968440144,
+      "beta": -0.18436474263149805,
       "maxDay21": 0.0591702691960303
      }
     },
@@ -5292,8 +5212,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7175705083766309,
-      "maxDay21": 0.026807466487180687
+      "beta": 0.7160904196842448,
+      "maxDay21": 0.026555990851374833
      }
     },
     "SHORT": {
@@ -5332,8 +5252,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5853206251648633,
-      "maxDay21": 0.08129767552448075
+      "beta": 1.5876612675481772,
+      "maxDay21": 0.05913977208208987
      }
     },
     "SHORT": {
@@ -5372,7 +5292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3167114145435207,
+      "beta": 0.3157137856679357,
       "maxDay21": 0.052527703188174124
      }
     },
@@ -5412,7 +5332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.7655845709087623,
+      "beta": -0.7657222325667112,
       "maxDay21": 0.034232252687974585
      }
     },
@@ -5426,7 +5346,7 @@
    "level": "clean"
   },
   "IAG": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Iamgold Corporation",
    "count": 0,
    "flags": {
@@ -5452,7 +5372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.872049125261232,
+      "beta": 1.8686435259817242,
       "maxDay21": 0.08375000953674316
      }
     },
@@ -5492,7 +5412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.35667310785946116,
+      "beta": 0.355014783696041,
       "maxDay21": 0.02723526052337011
      }
     },
@@ -5532,7 +5452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0363194297056622,
+      "beta": 1.033561491744559,
       "maxDay21": 0.046810507846904104
      }
     },
@@ -5540,6 +5460,46 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0368
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "IDXX": {
+   "asOf": "2026-12-10",
+   "companyName": "IDEXX Laboratories, Inc.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.017403064209704056
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.023185137983432136
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 1043579000.0,
+      "operatingIncome": 1360031000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.6636772989481982,
+      "maxDay21": 0.03647637164298656
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.031400003
     }
    },
    "known": 4,
@@ -5572,7 +5532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1405181324031428,
+      "beta": 1.1385673334289703,
       "maxDay21": 0.06461980594227024
      }
     },
@@ -5612,7 +5572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2835984658297097,
+      "beta": 0.29523951734375736,
       "maxDay21": 0.06777828166805855
      }
     },
@@ -5652,7 +5612,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3501100343464533,
+      "beta": 0.3448539114212316,
       "maxDay21": 0.20584309711123616
      }
     },
@@ -5692,7 +5652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3572522666526802,
+      "beta": 0.35772537496603984,
       "maxDay21": 0.033376172557066264
      }
     },
@@ -5732,7 +5692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.08916162687180973,
+      "beta": 0.08824480038982027,
       "maxDay21": 0.04103901325168002
      }
     },
@@ -5772,7 +5732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2987135865472108,
+      "beta": 1.3058276549482755,
       "maxDay21": 0.07635829446340248
      }
     },
@@ -5812,7 +5772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2692670341754961,
+      "beta": 1.269710088267889,
       "maxDay21": 0.0270018592209742
      }
     },
@@ -5852,8 +5812,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.576842333980815,
-      "maxDay21": 0.05220542823370167
+      "beta": 0.5762900622129055,
+      "maxDay21": 0.0510677455644164
      }
     },
     "SHORT": {
@@ -5892,7 +5852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.024392795888472707,
+      "beta": -0.02464635755948081,
       "maxDay21": 0.09250452446103097
      }
     },
@@ -5932,7 +5892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.36227573105877703,
+      "beta": 0.3717171644575232,
       "maxDay21": 0.08670521777428442
      }
     },
@@ -5972,7 +5932,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.05022230481224,
+      "beta": 1.048276561963689,
       "maxDay21": 0.19481127415742416
      }
     },
@@ -6012,7 +5972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.46285193675614955,
+      "beta": 0.4676246762682911,
       "maxDay21": 0.04938266828987525
      }
     },
@@ -6052,7 +6012,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4671551411864066,
+      "beta": 1.5282615604049945,
       "maxDay21": 0.30404993756745435
      }
     },
@@ -6092,7 +6052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7113339083555605,
+      "beta": 0.709427251477915,
       "maxDay21": 0.06987574615944325
      }
     },
@@ -6132,7 +6092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.31160508239511614,
+      "beta": 0.31242637133622503,
       "maxDay21": 0.02466118093278369
      }
     },
@@ -6172,7 +6132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.7701717715265615,
+      "beta": 1.7726913474693684,
       "maxDay21": 0.24838409596552058
      }
     },
@@ -6212,7 +6172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7982045168364322,
+      "beta": 0.8047589471405382,
       "maxDay21": 0.0488338238523256
      }
     },
@@ -6252,8 +6212,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8409550878846546,
-      "maxDay21": 0.02911437725055066
+      "beta": 0.839592217919527,
+      "maxDay21": 0.028503076574986075
      }
     },
     "SHORT": {
@@ -6292,8 +6252,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2632498111424544,
-      "maxDay21": 0.04279911681367632
+      "beta": 0.26115925834296194,
+      "maxDay21": 0.031503730766165194
      }
     },
     "SHORT": {
@@ -6332,7 +6292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.3295411238361923,
+      "beta": -0.3335897930220531,
       "maxDay21": 0.037548195502169035
      }
     },
@@ -6372,7 +6332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5160194964574004,
+      "beta": 0.5133777545317431,
       "maxDay21": 0.057743846981633595
      }
     },
@@ -6412,7 +6372,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 3.3022263545851156,
+      "beta": 3.3074292542820976,
       "maxDay21": 0.14454085043190057
      }
     },
@@ -6426,7 +6386,7 @@
    "level": "clean"
   },
   "LSCC": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Lattice Semiconductor Corporati",
    "count": 1,
    "flags": {
@@ -6452,7 +6412,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 3.076753163325635,
+      "beta": 3.0746731201446185,
       "maxDay21": 0.18085632695960996
      }
     },
@@ -6492,7 +6452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5829661936381831,
+      "beta": 0.5762860723834267,
       "maxDay21": 0.0345489220083548
      }
     },
@@ -6500,6 +6460,46 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0652
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "MA": {
+   "asOf": "2026-12-04",
+   "companyName": "Mastercard Incorporated",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.1263700838168924
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.02119808955550695
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 16433000000.0,
+      "operatingIncome": 19514000000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.2740440400815286,
+      "maxDay21": 0.019353095598773518
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0088
     }
    },
    "known": 4,
@@ -6532,7 +6532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.0021864923654220853,
+      "beta": -0.0031773301560080796,
       "maxDay21": 0.04209316947820274
      }
     },
@@ -6572,7 +6572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2115188654377642,
+      "beta": 0.20875361716547705,
       "maxDay21": 0.026842209313334253
      }
     },
@@ -6612,7 +6612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7021150305819254,
+      "beta": 0.7011416238848515,
       "maxDay21": 0.13896718769224603
      }
     },
@@ -6652,7 +6652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5589150301668608,
+      "beta": 0.5563898828053802,
       "maxDay21": 0.026608466760026817
      }
     },
@@ -6692,8 +6692,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9589087047067971,
-      "maxDay21": 0.0450011784639881
+      "beta": 0.9574252090076425,
+      "maxDay21": 0.030871708218696226
      }
     },
     "SHORT": {
@@ -6708,7 +6708,7 @@
   "MBX": {
    "asOf": "2026-12-08",
    "companyName": "MBX Biosciences, Inc.",
-   "count": 2,
+   "count": 3,
    "flags": {
     "ASSET_BLOAT": {
      "on": false,
@@ -6729,11 +6729,11 @@
      }
     },
     "LOTTO": {
-     "on": false,
+     "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2839419329205355,
-      "maxDay21": 0.1015136765175162
+      "beta": 1.2876506246869228,
+      "maxDay21": 0.6407428964989894
      }
     },
     "SHORT": {
@@ -6743,7 +6743,47 @@
     }
    },
    "known": 4,
-   "level": "caution"
+   "level": "veto"
+  },
+  "MD": {
+   "asOf": "2026-12-10",
+   "companyName": "Pediatrix Medical Group, Inc.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.043664235611093005
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.033655812545128505
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 252633000.0,
+      "operatingIncome": 231085000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.24214508759522646,
+      "maxDay21": 0.02194032869299023
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.069299996
+    }
+   },
+   "known": 4,
+   "level": "clean"
   },
   "META": {
    "asOf": "2026-12-04",
@@ -6772,7 +6812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.371124989144638,
+      "beta": 1.370155913061135,
       "maxDay21": 0.0655444457781933
      }
     },
@@ -6812,8 +6852,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5401317097840864,
-      "maxDay21": 0.06024102090715977
+      "beta": 0.5425072697031567,
+      "maxDay21": 0.06012912549760974
      }
     },
     "SHORT": {
@@ -6852,7 +6892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.059382304853566,
+      "beta": 1.0570349204470424,
       "maxDay21": 0.04734708553028666
      }
     },
@@ -6860,6 +6900,46 @@
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.2573
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "MOD": {
+   "asOf": "2026-12-10",
+   "companyName": "Modexus Solutions, Inc.",
+   "count": 1,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.3947642886942011
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.00813380685072751
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 105400000.0,
+      "operatingIncome": 371000000.0
+     }
+    },
+    "LOTTO": {
+     "on": true,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 2.379779707477549,
+      "maxDay21": 0.3258994488686622
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0736
     }
    },
    "known": 4,
@@ -6892,8 +6972,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9329940264338428,
-      "maxDay21": 0.05328228154663872
+      "beta": 0.9320275988414974,
+      "maxDay21": 0.035219869167687934
      }
     },
     "SHORT": {
@@ -6932,8 +7012,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.0912257437105177,
-      "maxDay21": 0.06608303198733023
+      "beta": 2.090921344443054,
+      "maxDay21": 0.06255140553014926
      }
     },
     "SHORT": {
@@ -6972,14 +7052,54 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.12011824737482649,
-      "maxDay21": 0.045983890125298243
+      "beta": -0.12119884809557797,
+      "maxDay21": 0.03907355303252302
      }
     },
     "SHORT": {
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0247
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "MPWR": {
+   "asOf": "2026-12-10",
+   "companyName": "Monolithic Power Systems, Inc.",
+   "count": 1,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.19294975684206994
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.018526650356523122
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 663261000.0,
+      "operatingIncome": 728636000.0
+     }
+    },
+    "LOTTO": {
+     "on": true,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 2.834338411259633,
+      "maxDay21": 0.16796983306600888
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.044
     }
    },
    "known": 4,
@@ -7012,7 +7132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.06195848179412,
+      "beta": 2.062088989203788,
       "maxDay21": 0.08758975297976757
      }
     },
@@ -7025,8 +7145,48 @@
    "known": 4,
    "level": "caution"
   },
+  "MRX": {
+   "asOf": "2026-12-10",
+   "companyName": "Marex Group Limited",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.4262251928020566
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.020591972620746413
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 647700000.0,
+      "operatingIncome": 1171100000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.019234498419612,
+      "maxDay21": 0.0674270450547767
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0418
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
   "MSGE": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Madison Square Garden Entertain",
    "count": 0,
    "flags": {
@@ -7052,7 +7212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.713453604886262,
+      "beta": 0.7149660850738551,
       "maxDay21": 0.06780529848547667
      }
     },
@@ -7092,7 +7252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5593022473699358,
+      "beta": 0.5589579696542485,
       "maxDay21": 0.02974405905406252
      }
     },
@@ -7132,8 +7292,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.08120978867350877,
-      "maxDay21": 0.026160736782616656
+      "beta": 0.0797589900764117,
+      "maxDay21": 0.025541521217810947
      }
     },
     "SHORT": {
@@ -7148,7 +7308,7 @@
   "NAVN": {
    "asOf": "2026-12-08",
    "companyName": "Navan, Inc.",
-   "count": 1,
+   "count": 2,
    "flags": {
     "ASSET_BLOAT": {
      "on": null,
@@ -7169,11 +7329,11 @@
      }
     },
     "LOTTO": {
-     "on": false,
+     "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2267033087057282,
-      "maxDay21": 0.07650952680400636
+      "beta": 1.2277319847541524,
+      "maxDay21": 0.17704348356827437
      }
     },
     "SHORT": {
@@ -7212,7 +7372,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 4.208204989645385,
+      "beta": 4.214077284463139,
       "maxDay21": 0.2028041567862673
      }
     },
@@ -7252,7 +7412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7371518009954524,
+      "beta": 0.7372559881118731,
       "maxDay21": 0.04987709465049606
      }
     },
@@ -7292,7 +7452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5686414942578948,
+      "beta": 0.5680372424987128,
       "maxDay21": 0.03257383421887994
      }
     },
@@ -7332,7 +7492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0805099628652275,
+      "beta": 1.0783433741186343,
       "maxDay21": 0.0973807774232438
      }
     },
@@ -7372,7 +7532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.694820000280195,
+      "beta": 1.6980021492224981,
       "maxDay21": 0.1323412978247509
      }
     },
@@ -7412,7 +7572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.36220582976871407,
+      "beta": 0.35768408527011164,
       "maxDay21": 0.0255849261347858
      }
     },
@@ -7426,7 +7586,7 @@
    "level": "clean"
   },
   "NIQ": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "NIQ Global Intelligence plc",
    "count": 0,
    "flags": {
@@ -7452,7 +7612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6299467728992955,
+      "beta": 0.6257176114289473,
       "maxDay21": 0.06034489467982351
      }
     },
@@ -7492,7 +7652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4580324678053636,
+      "beta": 1.4545886724735877,
       "maxDay21": 0.054440323773566224
      }
     },
@@ -7532,7 +7692,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.68335520817274,
+      "beta": 1.6938304231681054,
       "maxDay21": 0.3075564681614209
      }
     },
@@ -7546,7 +7706,7 @@
    "level": "veto"
   },
   "NVT": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "nVent Electric plc",
    "count": 1,
    "flags": {
@@ -7572,7 +7732,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.2510085027000173,
+      "beta": 2.2515517685121216,
       "maxDay21": 0.09897881179817292
      }
     },
@@ -7612,7 +7772,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1482017148313854,
+      "beta": 1.1445448581469406,
       "maxDay21": 0.17747439217707162
      }
     },
@@ -7652,7 +7812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4564616922487466,
+      "beta": 0.4592388773899259,
       "maxDay21": 0.0050541294509907075
      }
     },
@@ -7692,7 +7852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5496150668004547,
+      "beta": 1.5513573241476786,
       "maxDay21": 0.12071736068923511
      }
     },
@@ -7732,7 +7892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6780635884758811,
+      "beta": 0.6797974292867351,
       "maxDay21": 0.0317695370967257
      }
     },
@@ -7772,8 +7932,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 3.097257098300867,
-      "maxDay21": 0.11902525726414703
+      "beta": 3.0985682355542807,
+      "maxDay21": 0.07180856915689171
      }
     },
     "SHORT": {
@@ -7812,7 +7972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.210069642889257,
+      "beta": 1.212714895354746,
       "maxDay21": 0.06061830344696273
      }
     },
@@ -7852,8 +8012,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.813985514713083,
-      "maxDay21": 0.04304536005648796
+      "beta": 0.8134934425518286,
+      "maxDay21": 0.02467210818967369
      }
     },
     "SHORT": {
@@ -7892,7 +8052,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 4.403818432493569,
+      "beta": 4.4100812946188395,
       "maxDay21": 0.17226892911346603
      }
     },
@@ -7932,7 +8092,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.7298070710519617,
+      "beta": 2.7320214145381754,
       "maxDay21": 0.0973383898687612
      }
     },
@@ -7972,7 +8132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7461501500891924,
+      "beta": 0.7457485222546676,
       "maxDay21": 0.06094184086412935
      }
     },
@@ -8012,7 +8172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2125343055133067,
+      "beta": 1.2095955432259873,
       "maxDay21": 0.14170255324679415
      }
     },
@@ -8052,7 +8212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.02023989376261577,
+      "beta": 0.018316932785404548,
       "maxDay21": 0.04068740517483893
      }
     },
@@ -8092,7 +8252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.36546546149338854,
+      "beta": -0.37233468135856074,
       "maxDay21": 0.057957891497671055
      }
     },
@@ -8132,7 +8292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7709500766118365,
+      "beta": 0.7711046143531571,
       "maxDay21": 0.05632123047394155
      }
     },
@@ -8172,7 +8332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.14662229874179392,
+      "beta": -0.1465333289760255,
       "maxDay21": 0.04576768161168676
      }
     },
@@ -8212,7 +8372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7914294941571098,
+      "beta": 0.7905620573107259,
       "maxDay21": 0.03270144652052154
      }
     },
@@ -8252,8 +8412,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.16834565431246187,
-      "maxDay21": 0.031859948492827694
+      "beta": -0.16463765041730913,
+      "maxDay21": 0.03153150105435776
      }
     },
     "SHORT": {
@@ -8292,7 +8452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.35167278061801094,
+      "beta": -0.3517785160378455,
       "maxDay21": 0.023094252697230644
      }
     },
@@ -8306,7 +8466,7 @@
    "level": "clean"
   },
   "PI": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Impinj, Inc.",
    "count": 2,
    "flags": {
@@ -8332,7 +8492,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.1157664822512947,
+      "beta": 2.117158686347124,
       "maxDay21": 0.10859572521250449
      }
     },
@@ -8372,54 +8532,14 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7928123955827009,
-      "maxDay21": 0.045743286138773875
+      "beta": 0.7888498430211349,
+      "maxDay21": 0.03598482887205612
      }
     },
     "SHORT": {
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.1723
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "PLGO": {
-   "asOf": "2026-12-08",
-   "companyName": "Pelagos Insurance Capital Limit",
-   "count": 1,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.057615652011320906
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.1349561155837451
-    },
-    "LOSS": {
-     "on": true,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": -409500000.0,
-      "operatingIncome": 323300000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.019949617520319544,
-      "maxDay21": 0.030747251750590898
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0356
     }
    },
    "known": 4,
@@ -8452,8 +8572,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8261214845401859,
-      "maxDay21": 0.09157435108986944
+      "beta": 1.8288261232079037,
+      "maxDay21": 0.06055502881115005
      }
     },
     "SHORT": {
@@ -8492,7 +8612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8979044923673534,
+      "beta": 1.8986883715577227,
       "maxDay21": 0.11060000355177046
      }
     },
@@ -8504,6 +8624,46 @@
    },
    "known": 4,
    "level": "clean"
+  },
+  "PRAX": {
+   "asOf": "2026-12-07",
+   "companyName": "Praxis Precision Medicines, Inc",
+   "count": 3,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": true,
+     "rule": "assets +50% in a year",
+     "value": 0.9413942994349114
+    },
+    "DILUTION": {
+     "on": true,
+     "rule": "shares +10% in a year",
+     "value": 0.2972210686261678
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": -249124000.0,
+      "operatingIncome": -326198000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.2235462123857355,
+      "maxDay21": 0.12211723203379488
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.1461
+    }
+   },
+   "known": 4,
+   "level": "veto"
   },
   "PRCH": {
    "asOf": "2026-12-08",
@@ -8532,7 +8692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5805925869435842,
+      "beta": 1.58738895411161,
       "maxDay21": 0.06740443708027888
      }
     },
@@ -8572,7 +8732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7667313099855071,
+      "beta": 0.7623288042728885,
       "maxDay21": 0.07487315594418154
      }
     },
@@ -8612,7 +8772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.12528107125941687,
+      "beta": -0.12596321839912855,
       "maxDay21": 0.031830848224308816
      }
     },
@@ -8652,7 +8812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3323886352739243,
+      "beta": 0.33315772568395885,
       "maxDay21": 0.004612987536283697
      }
     },
@@ -8660,6 +8820,46 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0375
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "PTGX": {
+   "asOf": "2026-12-08",
+   "companyName": "Protagonist Therapeutics, Inc.",
+   "count": 1,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": -0.10277216422169255
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.025276554215760916
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 56081000.0,
+      "operatingIncome": -158127000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.8337522463406132,
+      "maxDay21": 0.08104661465094476
+     }
+    },
+    "SHORT": {
+     "on": true,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.1776
     }
    },
    "known": 4,
@@ -8692,7 +8892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5508534742376563,
+      "beta": 1.5458019930324849,
       "maxDay21": 0.1188546098534391
      }
     },
@@ -8732,7 +8932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0575248561774464,
+      "beta": 1.051001569378383,
       "maxDay21": 0.0649760731289113
      }
     },
@@ -8772,7 +8972,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7011790296538408,
+      "beta": 0.7044080010889532,
       "maxDay21": 0.15366403432577336
      }
     },
@@ -8812,14 +9012,54 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8951929826820475,
-      "maxDay21": 0.047148969499844595
+      "beta": 0.8959593798425489,
+      "maxDay21": 0.03315276905229769
      }
     },
     "SHORT": {
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0254
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "RAL": {
+   "asOf": "2026-12-10",
+   "companyName": "Ralliant Corporation",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": -0.19023604695512142
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.0007989714088316724
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 358400000.0,
+      "operatingIncome": 258700000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.7134817089061003,
+      "maxDay21": 0.05945596824469357
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0648
     }
    },
    "known": 4,
@@ -8852,7 +9092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6051005905548945,
+      "beta": 1.6082153397489833,
       "maxDay21": 0.10552226404889598
      }
     },
@@ -8892,7 +9132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6544541110629738,
+      "beta": 1.6588931278796921,
       "maxDay21": 0.16400348374855223
      }
     },
@@ -8904,6 +9144,46 @@
    },
    "known": 4,
    "level": "veto"
+  },
+  "RCL": {
+   "asOf": "2026-12-04",
+   "companyName": "Royal Caribbean Cruises Ltd.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.12271378473158889
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.005664626644113824
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 1236000000.0,
+      "operatingIncome": 4910000000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.4469547521828596,
+      "maxDay21": 0.04313731291243261
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0629
+    }
+   },
+   "known": 4,
+   "level": "clean"
   },
   "REGN": {
    "asOf": "2026-12-08",
@@ -8932,7 +9212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.37926586190336375,
+      "beta": 0.37600099872131526,
       "maxDay21": 0.04759937710767037
      }
     },
@@ -8972,7 +9252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6581477511308702,
+      "beta": 1.6592980065469691,
       "maxDay21": 0.0943016059721653
      }
     },
@@ -9012,7 +9292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9852639454265558,
+      "beta": 0.9856898474135494,
       "maxDay21": 0.09910851703691437
      }
     },
@@ -9052,8 +9332,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4843026111123001,
-      "maxDay21": 0.02552059855588662
+      "beta": 0.48381476460010503,
+      "maxDay21": 0.022965593356984337
      }
     },
     "SHORT": {
@@ -9092,54 +9372,14 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.45141289993541,
-      "maxDay21": 0.09623650384233318
+      "beta": 1.451265902354044,
+      "maxDay21": 0.07821701874816323
      }
     },
     "SHORT": {
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.2349
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "RLJ": {
-   "asOf": "2026-12-03",
-   "companyName": "RLJ Lodging Trust",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.02902385583262812
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.01441984852570144
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 243798000.0,
-      "operatingIncome": 127026000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.5853012388438015,
-      "maxDay21": 0.030303057248691756
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.077
     }
    },
    "known": 4,
@@ -9172,7 +9412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9965501088677672,
+      "beta": 0.9954276940852639,
       "maxDay21": 0.05156245986846453
      }
     },
@@ -9212,7 +9452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0277815132346801,
+      "beta": 1.0276843172986427,
       "maxDay21": 0.06838251353601432
      }
     },
@@ -9252,7 +9492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.07229767218219282,
+      "beta": -0.0727552687873237,
       "maxDay21": 0.04005414600209267
      }
     },
@@ -9292,7 +9532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.20490809550517874,
+      "beta": 0.20071933542398335,
       "maxDay21": 0.03209165853629736
      }
     },
@@ -9332,7 +9572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1142457418423872,
+      "beta": 1.1154388259580275,
       "maxDay21": 0.0771745974143796
      }
     },
@@ -9372,7 +9612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0900514283048626,
+      "beta": 1.0885784664721447,
       "maxDay21": 0.04179859533401742
      }
     },
@@ -9412,7 +9652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.037223528812732,
+      "beta": 1.0339978145840365,
       "maxDay21": 0.014542939352453876
      }
     },
@@ -9452,7 +9692,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2099967112321692,
+      "beta": 1.2131430228223155,
       "maxDay21": 0.19977424684664968
      }
     },
@@ -9492,7 +9732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.21176301216626456,
+      "beta": 0.2087813269487723,
       "maxDay21": 0.12779147304129612
      }
     },
@@ -9532,7 +9772,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3381480470780645,
+      "beta": 1.3378001368903374,
       "maxDay21": 0.17652094708439625
      }
     },
@@ -9572,7 +9812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9135054708564301,
+      "beta": 0.9093484443227697,
       "maxDay21": 0.09099797722136826
      }
     },
@@ -9612,7 +9852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.598307133330037,
+      "beta": 1.5966655377124959,
       "maxDay21": 0.05567713546188413
      }
     },
@@ -9652,8 +9892,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7964083654224628,
-      "maxDay21": 0.14008620228977198
+      "beta": 0.7923561982267966,
+      "maxDay21": 0.01392027239636695
      }
     },
     "SHORT": {
@@ -9692,7 +9932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5301020863356415,
+      "beta": 0.529535621136787,
       "maxDay21": 0.02736515891427871
      }
     },
@@ -9732,7 +9972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6770236402143144,
+      "beta": 1.675531188922433,
       "maxDay21": 0.08551569452526198
      }
     },
@@ -9772,7 +10012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.29831562440572745,
+      "beta": 0.29617829492001385,
       "maxDay21": 0.021935493715347754
      }
     },
@@ -9812,7 +10052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.1461790042744101,
+      "beta": 0.15006343830821148,
       "maxDay21": 0.04000003212376635
      }
     },
@@ -9852,7 +10092,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.503740650569082,
+      "beta": 1.5095900803460889,
       "maxDay21": 1.563587705005673
      }
     },
@@ -9864,46 +10104,6 @@
    },
    "known": 4,
    "level": "veto"
-  },
-  "SMA": {
-   "asOf": "2026-12-03",
-   "companyName": "SmartStop Self Storage REIT, In",
-   "count": 1,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.19103437840188398
-    },
-    "DILUTION": {
-     "on": true,
-     "rule": "shares +10% in a year",
-     "value": 1.3908429664827127
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 84969000.0,
-      "operatingIncome": 61063000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.35350081532793975,
-      "maxDay21": 0.024910965903209625
-     }
-    },
-    "SHORT": {
-     "on": true,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.1832
-    }
-   },
-   "known": 4,
-   "level": "clean"
   },
   "SMMT": {
    "asOf": "2026-12-07",
@@ -9932,7 +10132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.0557589183976512,
+      "beta": 2.058758798099017,
       "maxDay21": 0.9200375943256109
      }
     },
@@ -9972,7 +10172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2166337795550166,
+      "beta": 1.217488982543639,
       "maxDay21": 0.06501118768431269
      }
     },
@@ -9980,46 +10180,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.1191
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "SONO": {
-   "asOf": "2026-12-09",
-   "companyName": "Sonos, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.13848542047765156
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.0205667830427545
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 122900000.0,
-      "operatingIncome": 91431000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 1.0293289741990588,
-      "maxDay21": 0.12847839873954636
-     }
-    },
-    "SHORT": {
-     "on": true,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.16389999
     }
    },
    "known": 4,
@@ -10052,7 +10212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3727583758430795,
+      "beta": 0.3709280061334227,
       "maxDay21": 0.028186613428455187
      }
     },
@@ -10092,7 +10252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.0893338365727445,
+      "beta": -0.08848049394936691,
       "maxDay21": 0.03672848614005364
      }
     },
@@ -10132,7 +10292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.22711872610130532,
+      "beta": 0.22903649345864607,
       "maxDay21": 0.02787880083125205
      }
     },
@@ -10172,7 +10332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.799988949154819,
+      "beta": 0.7963637338068642,
       "maxDay21": 0.0464097836629076
      }
     },
@@ -10186,7 +10346,7 @@
    "level": "clean"
   },
   "STX": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Seagate Technology Holdings PLC",
    "count": 1,
    "flags": {
@@ -10212,7 +10372,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.784867298105219,
+      "beta": 2.789575758172242,
       "maxDay21": 0.13804941789495562
      }
     },
@@ -10252,7 +10412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.199048515059409,
+      "beta": 1.1990763799219275,
       "maxDay21": 0.038641852771481355
      }
     },
@@ -10292,7 +10452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4147795322908154,
+      "beta": 1.419996902933878,
       "maxDay21": 0.08154782778989755
      }
     },
@@ -10332,7 +10492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.023082025621765465,
+      "beta": -0.023111568116524425,
       "maxDay21": 0.024014530764574493
      }
     },
@@ -10372,8 +10532,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5292201758989958,
-      "maxDay21": 0.029868927193465344
+      "beta": 0.5312770844137746,
+      "maxDay21": 0.02970583298627072
      }
     },
     "SHORT": {
@@ -10412,7 +10572,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3076506874063127,
+      "beta": 1.3077291677468368,
       "maxDay21": 0.15751300703110016
      }
     },
@@ -10452,7 +10612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3700219103374294,
+      "beta": 0.3692117698107365,
       "maxDay21": 0.03948607290038164
      }
     },
@@ -10492,7 +10652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8147276112891743,
+      "beta": 0.8146261274128276,
       "maxDay21": 0.09731008772369942
      }
     },
@@ -10532,8 +10692,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.28110430764900235,
-      "maxDay21": 0.04728232738718363
+      "beta": 0.2820748680797927,
+      "maxDay21": 0.046792288500793866
      }
     },
     "SHORT": {
@@ -10572,7 +10732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.640436207086298,
+      "beta": 0.6408735518869486,
       "maxDay21": 0.09595242090792655
      }
     },
@@ -10586,7 +10746,7 @@
    "level": "caution"
   },
   "TMO": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Thermo Fisher Scientific Inc",
    "count": 0,
    "flags": {
@@ -10612,54 +10772,14 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.643474257510491,
-      "maxDay21": 0.03867521840563626
+      "beta": 0.6422051294999586,
+      "maxDay21": 0.03772745390919896
      }
     },
     "SHORT": {
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0127
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "TNET": {
-   "asOf": "2026-12-04",
-   "companyName": "TriNet Group, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.07817431415392084
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.043401256667355725
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 234000000.0,
-      "operatingIncome": 273000000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": -0.06954702671260624,
-      "maxDay21": 0.05190586973301081
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0713
     }
    },
    "known": 4,
@@ -10692,7 +10812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5437782345769422,
+      "beta": 1.5437267330654456,
       "maxDay21": 0.0980212201097923
      }
     },
@@ -10704,6 +10824,46 @@
    },
    "known": 4,
    "level": "caution"
+  },
+  "TNK": {
+   "asOf": "2026-12-10",
+   "companyName": "Teekay Tankers Ltd.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.13561820657680368
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.005444951442547419
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 13624000.0,
+      "operatingIncome": 215008000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.31607216076818334,
+      "maxDay21": 0.03803965983913393
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0328
+    }
+   },
+   "known": 4,
+   "level": "clean"
   },
   "TOST": {
    "asOf": "2026-12-09",
@@ -10732,7 +10892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7990776351892216,
+      "beta": 0.794936691950483,
       "maxDay21": 0.0375730631395228
      }
     },
@@ -10772,7 +10932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5999637786355612,
+      "beta": 1.6022204100870752,
       "maxDay21": 0.06734085079763652
      }
     },
@@ -10812,54 +10972,14 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3376944451002324,
-      "maxDay21": 0.07307270510321318
+      "beta": 1.3373233562592566,
+      "maxDay21": 0.03752757100481108
      }
     },
     "SHORT": {
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0876
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "TRGP": {
-   "asOf": "2026-12-03",
-   "companyName": "Targa Resources, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.10927637337743734
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.01424325209649957
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 584100000.0,
-      "operatingIncome": 3331200000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": -0.06812680891169641,
-      "maxDay21": 0.037181825617625064
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0325
     }
    },
    "known": 4,
@@ -10892,7 +11012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4877565293644354,
+      "beta": 0.48673217650265427,
       "maxDay21": 0.03880336014280705
      }
     },
@@ -10932,7 +11052,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.1566496616385846,
+      "beta": 2.1523537501362093,
       "maxDay21": 0.11462605775060153
      }
     },
@@ -10972,7 +11092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2340759583105205,
+      "beta": 1.2314289821287476,
       "maxDay21": 0.0779510495322111
      }
     },
@@ -11012,8 +11132,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.7016725090070706,
-      "maxDay21": 0.12045695266232004
+      "beta": 2.7012935826511195,
+      "maxDay21": 0.07771969418326607
      }
     },
     "SHORT": {
@@ -11052,7 +11172,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.401140127379182,
+      "beta": 2.3989972750167103,
       "maxDay21": 0.11293440878340677
      }
     },
@@ -11092,8 +11212,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3595867554032363,
-      "maxDay21": 0.0361104635536027
+      "beta": 0.3584839984884523,
+      "maxDay21": 0.026011564470181714
      }
     },
     "SHORT": {
@@ -11132,7 +11252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3127534100785976,
+      "beta": 1.3239503026317117,
       "maxDay21": 0.061005576362823
      }
     },
@@ -11172,7 +11292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3331327751450016,
+      "beta": 0.3353823196206251,
       "maxDay21": 0.13854054783912506
      }
     },
@@ -11185,8 +11305,48 @@
    "known": 4,
    "level": "clean"
   },
+  "URI": {
+   "asOf": "2026-12-10",
+   "companyName": "United Rentals, Inc.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.0604694102190817
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.03383716813460058
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 662000000.0,
+      "operatingIncome": 3974000000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 1.2459074130684917,
+      "maxDay21": 0.06910610829976682
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.024300002
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
   "UTHR": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "United Therapeutics Corporation",
    "count": 0,
    "flags": {
@@ -11212,7 +11372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.38724556516476,
+      "beta": 0.38439401599500833,
       "maxDay21": 0.04635985184908731
      }
     },
@@ -11252,7 +11412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.31623492357944444,
+      "beta": 0.314291134130047,
       "maxDay21": 0.019154255847419144
      }
     },
@@ -11292,8 +11452,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0907854042462843,
-      "maxDay21": 0.04741419321382723
+      "beta": 1.086027628998566,
+      "maxDay21": 0.10504625848743054
      }
     },
     "SHORT": {
@@ -11332,8 +11492,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4131487180553896,
-      "maxDay21": 0.06902234587124667
+      "beta": 0.41718786627259385,
+      "maxDay21": 0.03694915771484375
      }
     },
     "SHORT": {
@@ -11372,8 +11532,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2338303008604004,
-      "maxDay21": 0.06340158775099525
+      "beta": 1.2317920551539898,
+      "maxDay21": 0.04159112280269506
      }
     },
     "SHORT": {
@@ -11412,7 +11572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.45552190272667953,
+      "beta": 0.4536916680745954,
       "maxDay21": 0.027104829154394494
      }
     },
@@ -11452,7 +11612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.07797990929332337,
+      "beta": 0.07515475094804243,
       "maxDay21": 0.04004646270397183
      }
     },
@@ -11492,8 +11652,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8771287622069948,
-      "maxDay21": 0.12804872375524767
+      "beta": 0.8714955101053256,
+      "maxDay21": 0.06453088433846821
      }
     },
     "SHORT": {
@@ -11532,7 +11692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.519449733837169,
+      "beta": 1.5191905410786237,
       "maxDay21": 0.06860247615327242
      }
     },
@@ -11540,6 +11700,46 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.044099998
+    }
+   },
+   "known": 4,
+   "level": "clean"
+  },
+  "VIRT": {
+   "asOf": "2026-12-10",
+   "companyName": "Virtu Financial, Inc.",
+   "count": 0,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.31174802234355825
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": -0.000663643667809799
+    },
+    "LOSS": {
+     "on": false,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": 454887000.0,
+      "operatingIncome": 1875578000.0
+     }
+    },
+    "LOTTO": {
+     "on": false,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 0.5668179589296694,
+      "maxDay21": 0.05821383602376362
+     }
+    },
+    "SHORT": {
+     "on": false,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.0735
     }
    },
    "known": 4,
@@ -11572,7 +11772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.17431790041049547,
+      "beta": -0.17534076767353007,
       "maxDay21": 0.03706764947337171
      }
     },
@@ -11586,7 +11786,7 @@
    "level": "clean"
   },
   "VLTO": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-10",
    "companyName": "Veralto Corp",
    "count": 0,
    "flags": {
@@ -11612,7 +11812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.10909420381970882,
+      "beta": 0.10536981199129024,
       "maxDay21": 0.023618726989191652
      }
     },
@@ -11652,8 +11852,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5973967529969263,
-      "maxDay21": 0.03907178613246787
+      "beta": 0.5955604421296626,
+      "maxDay21": 0.024769161853199106
      }
     },
     "SHORT": {
@@ -11692,7 +11892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.070494759183,
+      "beta": 1.0700235898295172,
       "maxDay21": 0.11947323443749425
      }
     },
@@ -11732,7 +11932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6036488539898246,
+      "beta": 0.6100471007599265,
       "maxDay21": 0.01687338593670984
      }
     },
@@ -11740,46 +11940,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0496
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "VSAT": {
-   "asOf": "2026-12-07",
-   "companyName": "ViaSat, Inc.",
-   "count": 1,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.014382232284430918
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": 0.04874639551660409
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 597111000.0,
-      "operatingIncome": 108125000.0
-     }
-    },
-    "LOTTO": {
-     "on": true,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 2.978549190720669,
-      "maxDay21": 0.16293982579092026
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.1082
     }
    },
    "known": 4,
@@ -11812,7 +11972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8845407756351757,
+      "beta": 0.892784962492689,
       "maxDay21": 0.08008214262751312
      }
     },
@@ -11820,46 +11980,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.102
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "VSXY": {
-   "asOf": "2026-12-09",
-   "companyName": "Victorias Secret & Co.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.10613415710503094
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": 0.016062329113924134
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 312000000.0,
-      "operatingIncome": 271000000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.9763976297757817,
-      "maxDay21": 0.09615933911776398
-     }
-    },
-    "SHORT": {
-     "on": true,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.161
     }
    },
    "known": 4,
@@ -11892,7 +12012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5272078031821927,
+      "beta": 0.5291731427994363,
       "maxDay21": 0.029692914963259875
      }
     },
@@ -11932,54 +12052,14 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9139381471507899,
-      "maxDay21": 0.041739523270886814
+      "beta": 0.9133519420528964,
+      "maxDay21": 0.03628442209193672
      }
     },
     "SHORT": {
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0327
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "WLY": {
-   "asOf": "2026-12-09",
-   "companyName": "John Wiley & Sons, Inc.",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.03702368894869934
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.04756251638760911
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 176673000.0,
-      "operatingIncome": 296062000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.23146431591151984,
-      "maxDay21": 0.1332624986064801
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.119399995
     }
    },
    "known": 4,
@@ -12012,7 +12092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.115556363210632,
+      "beta": 1.116246787282313,
       "maxDay21": 0.08832525038432615
      }
     },
@@ -12052,7 +12132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.07900470150630427,
+      "beta": 0.0892929853043189,
       "maxDay21": 0.043588157762673996
      }
     },
@@ -12092,8 +12172,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5196967486487047,
-      "maxDay21": 0.025713004212396084
+      "beta": 0.519946303109562,
+      "maxDay21": 0.022946304680680596
      }
     },
     "SHORT": {
@@ -12132,8 +12212,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.080252512176721,
-      "maxDay21": 0.049064806780185766
+      "beta": 2.07631255385894,
+      "maxDay21": 0.048107930017443845
      }
     },
     "SHORT": {
@@ -12172,7 +12252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.20943923979127,
+      "beta": 1.213366446340311,
       "maxDay21": 0.08558437000114094
      }
     },
@@ -12212,7 +12292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7462892066906877,
+      "beta": 0.742490473318336,
       "maxDay21": 0.06148744005515572
      }
     },
@@ -12252,7 +12332,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.139684028720878,
+      "beta": 2.141127154222562,
       "maxDay21": 0.09894951045903766
      }
     },
@@ -12292,7 +12372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6673242815147254,
+      "beta": 0.6676341446226643,
       "maxDay21": 0.03318657363524946
      }
     },
@@ -12332,7 +12412,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3454650122886462,
+      "beta": 1.346758204073947,
       "maxDay21": 0.17667588992368577
      }
     },
@@ -12348,19 +12428,19 @@
  },
  "tracked": {
   "caution": {
-   "avgExcess": 18.6,
-   "avgReturn": 13.7,
+   "avgExcess": 19.9,
+   "avgReturn": 14.7,
    "n": 44
   },
   "clean": {
-   "avgExcess": 12.8,
-   "avgReturn": 8.0,
-   "n": 244
+   "avgExcess": 12.0,
+   "avgReturn": 7.4,
+   "n": 245
   },
   "veto": {
-   "avgExcess": 9.9,
-   "avgReturn": 4.7,
-   "n": 15
+   "avgExcess": 9.2,
+   "avgReturn": 4.5,
+   "n": 17
   }
  }
 }
