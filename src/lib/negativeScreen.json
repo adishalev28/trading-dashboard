@@ -14,7 +14,7 @@
  "meta": {
   "asOf": "2026-12-10",
   "cautionAt": 2,
-  "generatedAt": "2026-12-10 00:26",
+  "generatedAt": "2026-12-10 10:00",
   "tested": [
    "DILUTION",
    "LOSS",
@@ -52,7 +52,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8115235597762483,
+      "beta": 0.8115231702016727,
       "maxDay21": 0.04249040713248742
      }
     },
@@ -92,7 +92,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4503421958683014,
+      "beta": 1.450341552616146,
       "maxDay21": 0.06802889283761848
      }
     },
@@ -132,7 +132,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.3229905138574076,
+      "beta": 2.3229912075914636,
       "maxDay21": 0.08668732600240858
      }
     },
@@ -172,7 +172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9456691917496931,
+      "beta": 0.9456696474225752,
       "maxDay21": 0.040720360233298614
      }
     },
@@ -212,7 +212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5791617952776527,
+      "beta": 0.5791623224977495,
       "maxDay21": 0.051456029114650415
      }
     },
@@ -252,7 +252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.0842873448329144,
+      "beta": -0.08428833558866053,
       "maxDay21": 0.041041791709401254
      }
     },
@@ -292,7 +292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.1482502963593474,
+      "beta": -0.148250551963915,
       "maxDay21": 0.028731334991322743
      }
     },
@@ -332,7 +332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3568066538781227,
+      "beta": 1.3568064301140936,
       "maxDay21": 0.07033952655457498
      }
     },
@@ -372,7 +372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4017369224058561,
+      "beta": 0.4017362864922661,
       "maxDay21": 0.006066679864464408
      }
     },
@@ -380,46 +380,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.026099999
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "AEM": {
-   "asOf": "2026-12-10",
-   "companyName": "Agnico Eagle Mines Limited",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.14954047781610025
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.0033542077618098354
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 4261981000.0,
-      "operatingIncome": 6327961000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 1.4662049137185171,
-      "maxDay21": 0.07506214154129998
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0137
     }
    },
    "known": 4,
@@ -452,7 +412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8168174952900048,
+      "beta": 0.8168195154295259,
       "maxDay21": 0.028155344500484514
      }
     },
@@ -492,7 +452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7227807936795707,
+      "beta": 0.7227802566005551,
       "maxDay21": 0.07935131176097965
      }
     },
@@ -500,46 +460,6 @@
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.1543
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "ALLE": {
-   "asOf": "2026-12-07",
-   "companyName": "Allegion plc",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.16397789562814746
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": -0.002176657089145162
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 685700000.0,
-      "operatingIncome": 859500000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.4613985882021286,
-      "maxDay21": 0.030771711114333744
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0273
     }
    },
    "known": 4,
@@ -572,7 +492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.35879987051681017,
+      "beta": 0.3587999837231191,
       "maxDay21": 0.028465895290518572
      }
     },
@@ -612,7 +532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.809147031319762,
+      "beta": 1.8091479456879527,
       "maxDay21": 0.11284045501398454
      }
     },
@@ -652,7 +572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4564648389727249,
+      "beta": 0.4564638014323619,
       "maxDay21": 0.055451615496736606
      }
     },
@@ -692,7 +612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0367434447479176,
+      "beta": 1.0367435179837778,
       "maxDay21": 0.06864160395890595
      }
     },
@@ -732,7 +652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0730404542044099,
+      "beta": 1.0730411563084046,
       "maxDay21": 0.10914284842354904
      }
     },
@@ -772,7 +692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6367601735293407,
+      "beta": 0.636760231651419,
       "maxDay21": 0.06525735576092462
      }
     },
@@ -812,7 +732,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.3959901751197696,
+      "beta": 2.3959924165630646,
       "maxDay21": 0.07456213400857492
      }
     },
@@ -852,7 +772,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9275127241987617,
+      "beta": 0.9275130190834673,
       "maxDay21": 0.19686728199405268
      }
     },
@@ -892,7 +812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6080999434176105,
+      "beta": 0.6081004591097686,
       "maxDay21": 0.027894817159522134
      }
     },
@@ -932,7 +852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2846693092134494,
+      "beta": 0.2846702817733958,
       "maxDay21": 0.04734568267435035
      }
     },
@@ -972,7 +892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.40812328853164975,
+      "beta": 0.4081234978265795,
       "maxDay21": 0.056978463882046304
      }
     },
@@ -1012,7 +932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.19912975120763501,
+      "beta": 0.19912927144650136,
       "maxDay21": 0.04097313367552857
      }
     },
@@ -1052,7 +972,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5130091937308435,
+      "beta": 0.5130086988935355,
       "maxDay21": 0.1610186768389037
      }
     },
@@ -1092,7 +1012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.0632178885544617,
+      "beta": 0.06321648296820052,
       "maxDay21": 0.0035175726716616396
      }
     },
@@ -1132,7 +1052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.525981532044927,
+      "beta": 0.525981521916909,
       "maxDay21": 0.051398748517244464
      }
     },
@@ -1172,7 +1092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4283359414770712,
+      "beta": 0.42833494395364347,
       "maxDay21": 0.043828017536097885
      }
     },
@@ -1212,7 +1132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.176359771213034,
+      "beta": 1.1763610725491906,
       "maxDay21": 0.10519125175809263
      }
     },
@@ -1252,7 +1172,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.02218789958163,
+      "beta": 2.0221909584898246,
       "maxDay21": 0.14712567775048924
      }
     },
@@ -1292,7 +1212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6535595644682315,
+      "beta": 1.6535607032720123,
       "maxDay21": 0.0745168833519061
      }
     },
@@ -1332,7 +1252,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.34607663020463875,
+      "beta": 0.3460770355215545,
       "maxDay21": 0.23888150701513444
      }
     },
@@ -1372,7 +1292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4831250020906201,
+      "beta": 0.48312535992216477,
       "maxDay21": 0.053133517346564574
      }
     },
@@ -1412,7 +1332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6728763850899272,
+      "beta": 0.6728764947603778,
       "maxDay21": 0.04590707561993845
      }
     },
@@ -1452,7 +1372,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9958445667065727,
+      "beta": 0.995845862111312,
       "maxDay21": 0.15209278387299796
      }
     },
@@ -1492,7 +1412,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.5832358618022417,
+      "beta": 2.5832378734210764,
       "maxDay21": 0.15005032480628788
      }
     },
@@ -1532,7 +1452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.07212583698744503,
+      "beta": 0.07212595502499874,
       "maxDay21": 0.11343247301449266
      }
     },
@@ -1572,7 +1492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.931339768909239,
+      "beta": 1.9313416811712865,
       "maxDay21": 0.08593751309672393
      }
     },
@@ -1612,7 +1532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.47610184659273036,
+      "beta": 0.4761021610037881,
       "maxDay21": 0.0297128990450084
      }
     },
@@ -1652,7 +1572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.1968964944532628,
+      "beta": 0.19689539365207356,
       "maxDay21": 0.021165974317299607
      }
     },
@@ -1692,7 +1612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9110825606911912,
+      "beta": 0.9110836711368558,
       "maxDay21": 0.05395681067529745
      }
     },
@@ -1732,7 +1652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.22410232395695,
+      "beta": 1.2241015264929513,
       "maxDay21": 0.07587857624046968
      }
     },
@@ -1772,7 +1692,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.36545441135142087,
+      "beta": 0.3654532067700727,
       "maxDay21": 0.18708354473045596
      }
     },
@@ -1812,7 +1732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9782002845450984,
+      "beta": 0.9781994894679445,
       "maxDay21": 0.12580246487820945
      }
     },
@@ -1852,7 +1772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3316660503230197,
+      "beta": 0.3316662326829595,
       "maxDay21": 0.06769401903326133
      }
     },
@@ -1892,7 +1812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.15253961560705723,
+      "beta": 0.1525407667857896,
       "maxDay21": 0.08473840380430664
      }
     },
@@ -1932,7 +1852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.585304123987658,
+      "beta": 0.5853004965306182,
       "maxDay21": 0.005190265031527863
      }
     },
@@ -1972,7 +1892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9648480395015883,
+      "beta": 0.9648490360426955,
       "maxDay21": 0.048300741347643505
      }
     },
@@ -2012,7 +1932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.032212559612826076,
+      "beta": -0.03221387876069145,
       "maxDay21": 0.0037289910113973423
      }
     },
@@ -2052,7 +1972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4054390853914769,
+      "beta": 0.4054397203315604,
       "maxDay21": 0.05300998659029266
      }
     },
@@ -2092,7 +2012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5961470032914291,
+      "beta": 0.5961453689242484,
       "maxDay21": 0.07225798529331295
      }
     },
@@ -2132,7 +2052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.333387172395086,
+      "beta": 0.33338847377372843,
       "maxDay21": 0.009959121071491106
      }
     },
@@ -2172,7 +2092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8242402387411796,
+      "beta": 1.824240381279252,
       "maxDay21": 0.07168178067448472
      }
     },
@@ -2212,7 +2132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.41199817894874413,
+      "beta": -0.41199885877043735,
       "maxDay21": 0.034100527932813485
      }
     },
@@ -2252,7 +2172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.225133571282815,
+      "beta": 1.2251343932704206,
       "maxDay21": 0.1006957467068137
      }
     },
@@ -2292,7 +2212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9083987714157649,
+      "beta": 0.9083996167849927,
       "maxDay21": 0.0702837623086281
      }
     },
@@ -2332,7 +2252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8701605036660833,
+      "beta": 0.8701597049724997,
       "maxDay21": 0.13951608925448
      }
     },
@@ -2372,7 +2292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5320259200579837,
+      "beta": 0.5320252180393118,
       "maxDay21": 0.03068083746037975
      }
     },
@@ -2412,7 +2332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4373562031311035,
+      "beta": 0.43735521006067235,
       "maxDay21": 0.035268655970029705
      }
     },
@@ -2452,7 +2372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5386061039969794,
+      "beta": 1.538606513136009,
       "maxDay21": 0.05372442823233037
      }
     },
@@ -2492,7 +2412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5987781487683074,
+      "beta": 0.5987778789036737,
       "maxDay21": 0.0640212177906585
      }
     },
@@ -2532,7 +2452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3478902460929336,
+      "beta": 0.34789084468838566,
       "maxDay21": 0.04910902434201958
      }
     },
@@ -2572,7 +2492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.27544184739038996,
+      "beta": 0.2754409846360472,
       "maxDay21": 0.02980657211667448
      }
     },
@@ -2612,7 +2532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.36635116752733954,
+      "beta": -0.36635253384664235,
       "maxDay21": 0.023776796088740726
      }
     },
@@ -2652,7 +2572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4175745829208866,
+      "beta": 0.4175753244448457,
       "maxDay21": 0.03731339632150399
      }
     },
@@ -2692,7 +2612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.22572641893229956,
+      "beta": 0.225724279864574,
       "maxDay21": 0.04488773517821332
      }
     },
@@ -2732,7 +2652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.495349824964031,
+      "beta": 0.49534992745823186,
       "maxDay21": 0.031021718356277983
      }
     },
@@ -2772,7 +2692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7516926140242597,
+      "beta": 0.7516937530098251,
       "maxDay21": 0.060085883900585335
      }
     },
@@ -2812,7 +2732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2723945576295983,
+      "beta": 1.2723946460563311,
       "maxDay21": 0.07616442441957672
      }
     },
@@ -2852,7 +2772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8358265056714244,
+      "beta": 0.8358251989948186,
       "maxDay21": 0.04360017927714899
      }
     },
@@ -2892,7 +2812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2406243435349606,
+      "beta": 1.2406259217632503,
       "maxDay21": 0.13529778523380354
      }
     },
@@ -2932,7 +2852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.82197908627444,
+      "beta": 1.821978336297272,
       "maxDay21": 0.07607053903593086
      }
     },
@@ -2972,7 +2892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6099351149673844,
+      "beta": 1.609935418056584,
       "maxDay21": 0.08027520502630092
      }
     },
@@ -3012,7 +2932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9396143731816701,
+      "beta": 0.9396133264934842,
       "maxDay21": 0.07511247116705522
      }
     },
@@ -3052,7 +2972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3250192490668147,
+      "beta": 0.32502088067913854,
       "maxDay21": 0.059001013522737455
      }
     },
@@ -3060,46 +2980,6 @@
      "on": true,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.20950001
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "DEO": {
-   "asOf": "2026-12-10",
-   "companyName": "Diageo plc",
-   "count": 0,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": -0.05022099671546165
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": 0.0010162368780219921
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 3195000000.0,
-      "operatingIncome": 3156000000.0
-     }
-    },
-    "LOTTO": {
-     "on": false,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 0.06003986354537633,
-      "maxDay21": 0.03537878274936368
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.0064999997
     }
    },
    "known": 4,
@@ -3132,7 +3012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0564295655896316,
+      "beta": 1.0564296473501025,
       "maxDay21": 0.0988748593956299
      }
     },
@@ -3172,7 +3052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.036293485095659495,
+      "beta": -0.03629343814772347,
       "maxDay21": 0.021999650700318174
      }
     },
@@ -3212,7 +3092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3508015473985448,
+      "beta": 0.35080136062362643,
       "maxDay21": 0.041363629427823234
      }
     },
@@ -3252,7 +3132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.012064576255019598,
+      "beta": -0.012064112074123287,
       "maxDay21": 0.032254420695354113
      }
     },
@@ -3292,7 +3172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.529688581272845,
+      "beta": 0.5296894112724825,
       "maxDay21": 0.04634853818872675
      }
     },
@@ -3332,7 +3212,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9387520210776956,
+      "beta": 0.9387512604599784,
       "maxDay21": 0.20964361533774634
      }
     },
@@ -3372,7 +3252,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2838318063583983,
+      "beta": 0.28383216351045737,
       "maxDay21": 0.15067775514417292
      }
     },
@@ -3412,7 +3292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5127132504334987,
+      "beta": 0.5127134292328998,
       "maxDay21": 0.03443434578744009
      }
     },
@@ -3452,7 +3332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3657315326813439,
+      "beta": 0.3657304044699093,
       "maxDay21": 0.04542275328232903
      }
     },
@@ -3492,7 +3372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6496366991539657,
+      "beta": 0.649637269218507,
       "maxDay21": 0.051158396105936754
      }
     },
@@ -3532,7 +3412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.022302154035519123,
+      "beta": 0.022302545383048964,
       "maxDay21": 0.1158906284796819
      }
     },
@@ -3572,7 +3452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2322120777442946,
+      "beta": 1.232212093036895,
       "maxDay21": 0.04367035241648476
      }
     },
@@ -3612,7 +3492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9107723837607312,
+      "beta": 0.9107700764521602,
       "maxDay21": 0.08520903982088712
      }
     },
@@ -3652,7 +3532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.5571599466211189,
+      "beta": -0.5571612362899372,
       "maxDay21": 0.02075053549172101
      }
     },
@@ -3692,7 +3572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.7717946460853541,
+      "beta": -0.7717945850302617,
       "maxDay21": 0.034599468406949496
      }
     },
@@ -3732,7 +3612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4625945090733883,
+      "beta": 1.462594686261487,
       "maxDay21": 0.1396687928316649
      }
     },
@@ -3772,7 +3652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.375519676456865,
+      "beta": 1.3755206399148157,
       "maxDay21": 0.08904928401106815
      }
     },
@@ -3812,7 +3692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1046499269996168,
+      "beta": 1.1046482016423136,
       "maxDay21": 0.0991414844901577
      }
     },
@@ -3852,7 +3732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6157109003973359,
+      "beta": 0.6157105204741908,
       "maxDay21": 0.03388523185014414
      }
     },
@@ -3892,7 +3772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.03905731936249714,
+      "beta": -0.03905807894982009,
       "maxDay21": 0.03259828788491692
      }
     },
@@ -3932,7 +3812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.23669251376127143,
+      "beta": 0.23669234851973342,
       "maxDay21": 0.026616831060291668
      }
     },
@@ -3972,7 +3852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.7122797542139605,
+      "beta": 1.712280915130608,
       "maxDay21": 0.09445435841092964
      }
     },
@@ -4012,7 +3892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.27520012568027546,
+      "beta": 0.2751993656314395,
       "maxDay21": 0.043083936317908744
      }
     },
@@ -4052,7 +3932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.3286258170264448,
+      "beta": -0.3286256633098529,
       "maxDay21": 0.025307849104764912
      }
     },
@@ -4092,7 +3972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.004957057342627841,
+      "beta": 0.004956085208720883,
       "maxDay21": 0.03202864284266704
      }
     },
@@ -4132,7 +4012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9653571185830974,
+      "beta": 0.9653567953221727,
       "maxDay21": 0.08189660251684172
      }
     },
@@ -4172,7 +4052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2025085722908555,
+      "beta": 1.2025086296122898,
       "maxDay21": 0.054467241902835806
      }
     },
@@ -4212,8 +4092,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.47071613997879985,
-      "maxDay21": 0.043667231450284394
+      "beta": 0.4711588922130811,
+      "maxDay21": 0.04366716414253946
      }
     },
     "SHORT": {
@@ -4252,7 +4132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.7125387930172942,
+      "beta": 1.7125396954020071,
       "maxDay21": 0.08829684980044883
      }
     },
@@ -4292,7 +4172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4651352871011497,
+      "beta": 0.4651355969178188,
       "maxDay21": 0.048841072542563646
      }
     },
@@ -4332,7 +4212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.601880693430006,
+      "beta": 0.6018815084439726,
       "maxDay21": 0.026380763648590877
      }
     },
@@ -4372,7 +4252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0286187088965784,
+      "beta": 1.0286193165526651,
       "maxDay21": 0.11323055944146887
      }
     },
@@ -4412,7 +4292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6040246215679475,
+      "beta": 1.604023689310444,
       "maxDay21": 0.09865229104969164
      }
     },
@@ -4452,7 +4332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5746425507959392,
+      "beta": 1.574645678441229,
       "maxDay21": 0.14424081652203324
      }
     },
@@ -4492,7 +4372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8697119446805056,
+      "beta": 0.8697134623604741,
       "maxDay21": 0.059721339776383386
      }
     },
@@ -4532,7 +4412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2305497035837178,
+      "beta": 1.2305500093684896,
       "maxDay21": 0.06419382302034271
      }
     },
@@ -4572,7 +4452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.34511106797543567,
+      "beta": 0.34510955129629,
       "maxDay21": 0.04513744717474921
      }
     },
@@ -4612,7 +4492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9170155544825146,
+      "beta": 0.9170176270172765,
       "maxDay21": 0.05174665587472704
      }
     },
@@ -4652,7 +4532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9519084290762843,
+      "beta": 0.9519097080678421,
       "maxDay21": 0.04935441308499233
      }
     },
@@ -4692,7 +4572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8663827753124792,
+      "beta": 0.8663817945654317,
       "maxDay21": 0.06394586501725197
      }
     },
@@ -4732,7 +4612,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.511739444860613,
+      "beta": 2.5117411423065246,
       "maxDay21": 0.04332496777589734
      }
     },
@@ -4772,7 +4652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.542380723287023,
+      "beta": 0.5423803102984707,
       "maxDay21": 0.0650115765189927
      }
     },
@@ -4812,7 +4692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8595248989327653,
+      "beta": 0.8595241124730693,
       "maxDay21": 0.1290729331309306
      }
     },
@@ -4852,7 +4732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.19555601687435173,
+      "beta": 0.19555555140102504,
       "maxDay21": 0.03938158077948817
      }
     },
@@ -4892,7 +4772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.12200580445095624,
+      "beta": 0.1220065766251006,
       "maxDay21": 0.035164800154935394
      }
     },
@@ -4932,7 +4812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.551850278639963,
+      "beta": 0.5518501964389142,
       "maxDay21": 0.029775602256563616
      }
     },
@@ -4972,7 +4852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5851757039514172,
+      "beta": 0.5851750710843007,
       "maxDay21": 0.02722523898070328
      }
     },
@@ -5012,7 +4892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.04514663273409312,
+      "beta": -0.04514684560014906,
       "maxDay21": 0.023417713993196587
      }
     },
@@ -5052,7 +4932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1013943015497976,
+      "beta": 1.1013958678182718,
       "maxDay21": 0.09216715490380945
      }
     },
@@ -5092,7 +4972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7095270674402915,
+      "beta": 0.7095274422808588,
       "maxDay21": 0.0365928231844439
      }
     },
@@ -5132,8 +5012,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.4562812575865993,
-      "maxDay21": 0.1737961534312087
+      "beta": 2.4563172079497053,
+      "maxDay21": 0.17379613761197366
      }
     },
     "SHORT": {
@@ -5172,7 +5052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.18436474263149805,
+      "beta": -0.18436326908103104,
       "maxDay21": 0.0591702691960303
      }
     },
@@ -5212,7 +5092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7160904196842448,
+      "beta": 0.7160912492801668,
       "maxDay21": 0.026555990851374833
      }
     },
@@ -5252,7 +5132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5876612675481772,
+      "beta": 1.5876607265195828,
       "maxDay21": 0.05913977208208987
      }
     },
@@ -5292,7 +5172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3157137856679357,
+      "beta": 0.31571348235236785,
       "maxDay21": 0.052527703188174124
      }
     },
@@ -5332,7 +5212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.7657222325667112,
+      "beta": -0.7657221439911747,
       "maxDay21": 0.034232252687974585
      }
     },
@@ -5372,7 +5252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8686435259817242,
+      "beta": 1.8686453769541835,
       "maxDay21": 0.08375000953674316
      }
     },
@@ -5412,7 +5292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.355014783696041,
+      "beta": 0.35501419579812726,
       "maxDay21": 0.02723526052337011
      }
     },
@@ -5452,7 +5332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.033561491744559,
+      "beta": 1.033564315698627,
       "maxDay21": 0.046810507846904104
      }
     },
@@ -5492,7 +5372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6636772989481982,
+      "beta": 0.6636778722185962,
       "maxDay21": 0.03647637164298656
      }
     },
@@ -5532,7 +5412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1385673334289703,
+      "beta": 1.138567966792475,
       "maxDay21": 0.06461980594227024
      }
     },
@@ -5572,7 +5452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.29523951734375736,
+      "beta": 0.2952409510414,
       "maxDay21": 0.06777828166805855
      }
     },
@@ -5612,7 +5492,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3448539114212316,
+      "beta": 0.3448542943231255,
       "maxDay21": 0.20584309711123616
      }
     },
@@ -5652,8 +5532,8 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.35772537496603984,
-      "maxDay21": 0.033376172557066264
+      "beta": 0.35816926189559045,
+      "maxDay21": 0.033376179188853605
      }
     },
     "SHORT": {
@@ -5692,7 +5572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.08824480038982027,
+      "beta": 0.0882442367190348,
       "maxDay21": 0.04103901325168002
      }
     },
@@ -5732,7 +5612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3058276549482755,
+      "beta": 1.3058271219702098,
       "maxDay21": 0.07635829446340248
      }
     },
@@ -5772,7 +5652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.269710088267889,
+      "beta": 1.269708306145179,
       "maxDay21": 0.0270018592209742
      }
     },
@@ -5812,7 +5692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5762900622129055,
+      "beta": 0.5762903813633663,
       "maxDay21": 0.0510677455644164
      }
     },
@@ -5852,7 +5732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.02464635755948081,
+      "beta": -0.024645862949149035,
       "maxDay21": 0.09250452446103097
      }
     },
@@ -5892,7 +5772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3717171644575232,
+      "beta": 0.3717152932495508,
       "maxDay21": 0.08670521777428442
      }
     },
@@ -5932,8 +5812,8 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.048276561963689,
-      "maxDay21": 0.19481127415742416
+      "beta": 1.0483275888774821,
+      "maxDay21": 0.19481126094865187
      }
     },
     "SHORT": {
@@ -5972,7 +5852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4676246762682911,
+      "beta": 0.4676240813872784,
       "maxDay21": 0.04938266828987525
      }
     },
@@ -6012,7 +5892,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5282615604049945,
+      "beta": 1.5282607099155712,
       "maxDay21": 0.30404993756745435
      }
     },
@@ -6052,7 +5932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.709427251477915,
+      "beta": 0.7094265802641365,
       "maxDay21": 0.06987574615944325
      }
     },
@@ -6092,7 +5972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.31242637133622503,
+      "beta": 0.3124268902771867,
       "maxDay21": 0.02466118093278369
      }
     },
@@ -6132,7 +6012,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.7726913474693684,
+      "beta": 1.7726908107020363,
       "maxDay21": 0.24838409596552058
      }
     },
@@ -6172,7 +6052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8047589471405382,
+      "beta": 0.8047608711409004,
       "maxDay21": 0.0488338238523256
      }
     },
@@ -6212,7 +6092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.839592217919527,
+      "beta": 0.8395922119601136,
       "maxDay21": 0.028503076574986075
      }
     },
@@ -6252,7 +6132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.26115925834296194,
+      "beta": 0.26115719771398027,
       "maxDay21": 0.031503730766165194
      }
     },
@@ -6292,7 +6172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.3335897930220531,
+      "beta": -0.3335891827557924,
       "maxDay21": 0.037548195502169035
      }
     },
@@ -6332,7 +6212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5133777545317431,
+      "beta": 0.5133771687392041,
       "maxDay21": 0.057743846981633595
      }
     },
@@ -6372,7 +6252,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 3.3074292542820976,
+      "beta": 3.3074322703906005,
       "maxDay21": 0.14454085043190057
      }
     },
@@ -6412,7 +6292,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 3.0746731201446185,
+      "beta": 3.07467426910336,
       "maxDay21": 0.18085632695960996
      }
     },
@@ -6452,7 +6332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5762860723834267,
+      "beta": 0.576286515591005,
       "maxDay21": 0.0345489220083548
      }
     },
@@ -6492,7 +6372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2740440400815286,
+      "beta": 0.27404308226496127,
       "maxDay21": 0.019353095598773518
      }
     },
@@ -6532,7 +6412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.0031773301560080796,
+      "beta": -0.003179268747568686,
       "maxDay21": 0.04209316947820274
      }
     },
@@ -6572,7 +6452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.20875361716547705,
+      "beta": 0.2087530519210929,
       "maxDay21": 0.026842209313334253
      }
     },
@@ -6612,7 +6492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7011416238848515,
+      "beta": 0.7011422052516074,
       "maxDay21": 0.13896718769224603
      }
     },
@@ -6652,7 +6532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5563898828053802,
+      "beta": 0.5563892874614326,
       "maxDay21": 0.026608466760026817
      }
     },
@@ -6692,7 +6572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9574252090076425,
+      "beta": 0.9574251737735862,
       "maxDay21": 0.030871708218696226
      }
     },
@@ -6732,7 +6612,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2876506246869228,
+      "beta": 1.2876473916448659,
       "maxDay21": 0.6407428964989894
      }
     },
@@ -6772,7 +6652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.24214508759522646,
+      "beta": 0.24214463664188915,
       "maxDay21": 0.02194032869299023
      }
     },
@@ -6812,7 +6692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.370155913061135,
+      "beta": 1.3701563025008334,
       "maxDay21": 0.0655444457781933
      }
     },
@@ -6852,7 +6732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5425072697031567,
+      "beta": 0.5425080455831277,
       "maxDay21": 0.06012912549760974
      }
     },
@@ -6892,7 +6772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0570349204470424,
+      "beta": 1.05703555403556,
       "maxDay21": 0.04734708553028666
      }
     },
@@ -6932,7 +6812,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.379779707477549,
+      "beta": 2.379779516212535,
       "maxDay21": 0.3258994488686622
      }
     },
@@ -6972,7 +6852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9320275988414974,
+      "beta": 0.9320279629342653,
       "maxDay21": 0.035219869167687934
      }
     },
@@ -7012,7 +6892,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.090921344443054,
+      "beta": 2.09092451359974,
       "maxDay21": 0.06255140553014926
      }
     },
@@ -7052,7 +6932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.12119884809557797,
+      "beta": -0.12119779936252277,
       "maxDay21": 0.03907355303252302
      }
     },
@@ -7060,46 +6940,6 @@
      "on": false,
      "rule": "short > 15% of float (info only, not counted)",
      "value": 0.0247
-    }
-   },
-   "known": 4,
-   "level": "clean"
-  },
-  "MPWR": {
-   "asOf": "2026-12-10",
-   "companyName": "Monolithic Power Systems, Inc.",
-   "count": 1,
-   "flags": {
-    "ASSET_BLOAT": {
-     "on": false,
-     "rule": "assets +50% in a year",
-     "value": 0.19294975684206994
-    },
-    "DILUTION": {
-     "on": false,
-     "rule": "shares +10% in a year",
-     "value": 0.018526650356523122
-    },
-    "LOSS": {
-     "on": false,
-     "rule": "operating loss or negative free cash flow",
-     "value": {
-      "freeCashFlow": 663261000.0,
-      "operatingIncome": 728636000.0
-     }
-    },
-    "LOTTO": {
-     "on": true,
-     "rule": "beta > 2 or a +15% day in the last month",
-     "value": {
-      "beta": 2.834338411259633,
-      "maxDay21": 0.16796983306600888
-     }
-    },
-    "SHORT": {
-     "on": false,
-     "rule": "short > 15% of float (info only, not counted)",
-     "value": 0.044
     }
    },
    "known": 4,
@@ -7132,7 +6972,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.062088989203788,
+      "beta": 2.0620892890750158,
       "maxDay21": 0.08758975297976757
      }
     },
@@ -7172,7 +7012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.019234498419612,
+      "beta": 1.0192359180166704,
       "maxDay21": 0.0674270450547767
      }
     },
@@ -7212,7 +7052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7149660850738551,
+      "beta": 0.7149661795293462,
       "maxDay21": 0.06780529848547667
      }
     },
@@ -7252,7 +7092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5589579696542485,
+      "beta": 0.5589583186867113,
       "maxDay21": 0.02974405905406252
      }
     },
@@ -7292,7 +7132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.0797589900764117,
+      "beta": 0.07975933410052867,
       "maxDay21": 0.025541521217810947
      }
     },
@@ -7332,7 +7172,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2277319847541524,
+      "beta": 1.2277333271416293,
       "maxDay21": 0.17704348356827437
      }
     },
@@ -7372,7 +7212,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 4.214077284463139,
+      "beta": 4.214079826474197,
       "maxDay21": 0.2028041567862673
      }
     },
@@ -7412,7 +7252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7372559881118731,
+      "beta": 0.7372564128577819,
       "maxDay21": 0.04987709465049606
      }
     },
@@ -7452,7 +7292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5680372424987128,
+      "beta": 0.5680371657882329,
       "maxDay21": 0.03257383421887994
      }
     },
@@ -7492,7 +7332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0783433741186343,
+      "beta": 1.0783429386588992,
       "maxDay21": 0.0973807774232438
      }
     },
@@ -7532,7 +7372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6980021492224981,
+      "beta": 1.6980043803441307,
       "maxDay21": 0.1323412978247509
      }
     },
@@ -7572,7 +7412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.35768408527011164,
+      "beta": 0.35768535753325065,
       "maxDay21": 0.0255849261347858
      }
     },
@@ -7612,7 +7452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6257176114289473,
+      "beta": 0.6257155922176472,
       "maxDay21": 0.06034489467982351
      }
     },
@@ -7652,7 +7492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4545886724735877,
+      "beta": 1.4545891673359423,
       "maxDay21": 0.054440323773566224
      }
     },
@@ -7692,7 +7532,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6938304231681054,
+      "beta": 1.693830890065535,
       "maxDay21": 0.3075564681614209
      }
     },
@@ -7732,7 +7572,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.2515517685121216,
+      "beta": 2.251553393100001,
       "maxDay21": 0.09897881179817292
      }
     },
@@ -7772,7 +7612,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1445448581469406,
+      "beta": 1.1445456969748715,
       "maxDay21": 0.17747439217707162
      }
     },
@@ -7812,7 +7652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4592388773899259,
+      "beta": 0.45923910858995065,
       "maxDay21": 0.0050541294509907075
      }
     },
@@ -7852,7 +7692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5513573241476786,
+      "beta": 1.551357539160802,
       "maxDay21": 0.12071736068923511
      }
     },
@@ -7892,7 +7732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6797974292867351,
+      "beta": 0.6797976329535992,
       "maxDay21": 0.0317695370967257
      }
     },
@@ -7932,7 +7772,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 3.0985682355542807,
+      "beta": 3.0985732045683383,
       "maxDay21": 0.07180856915689171
      }
     },
@@ -7972,7 +7812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.212714895354746,
+      "beta": 1.2127158228529595,
       "maxDay21": 0.06061830344696273
      }
     },
@@ -8012,7 +7852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8134934425518286,
+      "beta": 0.8134927721669001,
       "maxDay21": 0.02467210818967369
      }
     },
@@ -8052,7 +7892,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 4.4100812946188395,
+      "beta": 4.410083680298891,
       "maxDay21": 0.17226892911346603
      }
     },
@@ -8092,7 +7932,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.7320214145381754,
+      "beta": 2.732022685862068,
       "maxDay21": 0.0973383898687612
      }
     },
@@ -8132,7 +7972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7457485222546676,
+      "beta": 0.7457504304597945,
       "maxDay21": 0.06094184086412935
      }
     },
@@ -8172,7 +8012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2095955432259873,
+      "beta": 1.2095961795181565,
       "maxDay21": 0.14170255324679415
      }
     },
@@ -8212,7 +8052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.018316932785404548,
+      "beta": 0.01831684227585865,
       "maxDay21": 0.04068740517483893
      }
     },
@@ -8252,7 +8092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.37233468135856074,
+      "beta": -0.3723330909524103,
       "maxDay21": 0.057957891497671055
      }
     },
@@ -8292,7 +8132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7711046143531571,
+      "beta": 0.771105690178023,
       "maxDay21": 0.05632123047394155
      }
     },
@@ -8332,7 +8172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.1465333289760255,
+      "beta": -0.14653204749660878,
       "maxDay21": 0.04576768161168676
      }
     },
@@ -8372,7 +8212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7905620573107259,
+      "beta": 0.7905628789010251,
       "maxDay21": 0.03270144652052154
      }
     },
@@ -8412,7 +8252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.16463765041730913,
+      "beta": -0.16463832968334524,
       "maxDay21": 0.03153150105435776
      }
     },
@@ -8452,7 +8292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.3517785160378455,
+      "beta": -0.3517786404385359,
       "maxDay21": 0.023094252697230644
      }
     },
@@ -8492,7 +8332,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.117158686347124,
+      "beta": 2.117159613958682,
       "maxDay21": 0.10859572521250449
      }
     },
@@ -8532,7 +8372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7888498430211349,
+      "beta": 0.7888502190714497,
       "maxDay21": 0.03598482887205612
      }
     },
@@ -8572,7 +8412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8288261232079037,
+      "beta": 1.8288254827099413,
       "maxDay21": 0.06055502881115005
      }
     },
@@ -8612,7 +8452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.8986883715577227,
+      "beta": 1.8986896649048906,
       "maxDay21": 0.11060000355177046
      }
     },
@@ -8652,7 +8492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2235462123857355,
+      "beta": 1.2235461501138578,
       "maxDay21": 0.12211723203379488
      }
     },
@@ -8692,7 +8532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.58738895411161,
+      "beta": 1.5873885254814655,
       "maxDay21": 0.06740443708027888
      }
     },
@@ -8732,7 +8572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7623288042728885,
+      "beta": 0.7623296021428327,
       "maxDay21": 0.07487315594418154
      }
     },
@@ -8772,7 +8612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.12596321839912855,
+      "beta": -0.12596409582511137,
       "maxDay21": 0.031830848224308816
      }
     },
@@ -8812,7 +8652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.33315772568395885,
+      "beta": 0.33315789654835987,
       "maxDay21": 0.004612987536283697
      }
     },
@@ -8852,7 +8692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8337522463406132,
+      "beta": 0.833751493913404,
       "maxDay21": 0.08104661465094476
      }
     },
@@ -8892,7 +8732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5458019930324849,
+      "beta": 1.5458033918633938,
       "maxDay21": 0.1188546098534391
      }
     },
@@ -8932,7 +8772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.051001569378383,
+      "beta": 1.0510018810609627,
       "maxDay21": 0.0649760731289113
      }
     },
@@ -8972,7 +8812,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7044080010889532,
+      "beta": 0.7044090162733542,
       "maxDay21": 0.15366403432577336
      }
     },
@@ -9012,7 +8852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8959593798425489,
+      "beta": 0.8959589889140025,
       "maxDay21": 0.03315276905229769
      }
     },
@@ -9052,7 +8892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.7134817089061003,
+      "beta": 1.7134811088965214,
       "maxDay21": 0.05945596824469357
      }
     },
@@ -9092,7 +8932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6082153397489833,
+      "beta": 1.608217645782527,
       "maxDay21": 0.10552226404889598
      }
     },
@@ -9132,7 +8972,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6588931278796921,
+      "beta": 1.6588947459449936,
       "maxDay21": 0.16400348374855223
      }
     },
@@ -9172,7 +9012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.4469547521828596,
+      "beta": 1.44695263217029,
       "maxDay21": 0.04313731291243261
      }
     },
@@ -9212,7 +9052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.37600099872131526,
+      "beta": 0.3760002117977184,
       "maxDay21": 0.04759937710767037
      }
     },
@@ -9252,7 +9092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6592980065469691,
+      "beta": 1.6592977027988678,
       "maxDay21": 0.0943016059721653
      }
     },
@@ -9292,7 +9132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9856898474135494,
+      "beta": 0.9856899967176946,
       "maxDay21": 0.09910851703691437
      }
     },
@@ -9332,7 +9172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.48381476460010503,
+      "beta": 0.4838151440450107,
       "maxDay21": 0.022965593356984337
      }
     },
@@ -9372,7 +9212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.451265902354044,
+      "beta": 1.4512660176768286,
       "maxDay21": 0.07821701874816323
      }
     },
@@ -9412,7 +9252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9954276940852639,
+      "beta": 0.99542893161168,
       "maxDay21": 0.05156245986846453
      }
     },
@@ -9452,7 +9292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0276843172986427,
+      "beta": 1.0276836371067557,
       "maxDay21": 0.06838251353601432
      }
     },
@@ -9492,7 +9332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.0727552687873237,
+      "beta": -0.07275660650273937,
       "maxDay21": 0.04005414600209267
      }
     },
@@ -9532,7 +9372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.20071933542398335,
+      "beta": 0.20072000951846192,
       "maxDay21": 0.03209165853629736
      }
     },
@@ -9572,7 +9412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1154388259580275,
+      "beta": 1.1154382636957374,
       "maxDay21": 0.0771745974143796
      }
     },
@@ -9612,7 +9452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0885784664721447,
+      "beta": 1.0885782965284319,
       "maxDay21": 0.04179859533401742
      }
     },
@@ -9652,7 +9492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0339978145840365,
+      "beta": 1.0339989205068683,
       "maxDay21": 0.014542939352453876
      }
     },
@@ -9692,7 +9532,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2131430228223155,
+      "beta": 1.2131436776224938,
       "maxDay21": 0.19977424684664968
      }
     },
@@ -9732,7 +9572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2087813269487723,
+      "beta": 0.20878193373433687,
       "maxDay21": 0.12779147304129612
      }
     },
@@ -9772,7 +9612,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3378001368903374,
+      "beta": 1.3377989431233317,
       "maxDay21": 0.17652094708439625
      }
     },
@@ -9812,7 +9652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9093484443227697,
+      "beta": 0.9093483400069218,
       "maxDay21": 0.09099797722136826
      }
     },
@@ -9852,7 +9692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5966655377124959,
+      "beta": 1.596668483639247,
       "maxDay21": 0.05567713546188413
      }
     },
@@ -9892,7 +9732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7923561982267966,
+      "beta": 0.7923572533968293,
       "maxDay21": 0.01392027239636695
      }
     },
@@ -9932,7 +9772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.529535621136787,
+      "beta": 0.5295360478667247,
       "maxDay21": 0.02736515891427871
      }
     },
@@ -9972,7 +9812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.675531188922433,
+      "beta": 1.6755321293057592,
       "maxDay21": 0.08551569452526198
      }
     },
@@ -10012,7 +9852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.29617829492001385,
+      "beta": 0.29617759414885514,
       "maxDay21": 0.021935493715347754
      }
     },
@@ -10052,7 +9892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.15006343830821148,
+      "beta": 0.15006427579070317,
       "maxDay21": 0.04000003212376635
      }
     },
@@ -10092,7 +9932,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5095900803460889,
+      "beta": 1.5095930131596416,
       "maxDay21": 1.563587705005673
      }
     },
@@ -10132,7 +9972,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.058758798099017,
+      "beta": 2.058758349670228,
       "maxDay21": 0.9200375943256109
      }
     },
@@ -10172,7 +10012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.217488982543639,
+      "beta": 1.2174885900496863,
       "maxDay21": 0.06501118768431269
      }
     },
@@ -10212,7 +10052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3709280061334227,
+      "beta": 0.37092706282764043,
       "maxDay21": 0.028186613428455187
      }
     },
@@ -10252,7 +10092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.08848049394936691,
+      "beta": -0.08848076107003494,
       "maxDay21": 0.03672848614005364
      }
     },
@@ -10292,7 +10132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.22903649345864607,
+      "beta": 0.22903825750356688,
       "maxDay21": 0.02787880083125205
      }
     },
@@ -10332,7 +10172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.7963637338068642,
+      "beta": 0.7963647765406986,
       "maxDay21": 0.0464097836629076
      }
     },
@@ -10372,7 +10212,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.789575758172242,
+      "beta": 2.789574967677303,
       "maxDay21": 0.13804941789495562
      }
     },
@@ -10412,7 +10252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.1990763799219275,
+      "beta": 1.1990766413643725,
       "maxDay21": 0.038641852771481355
      }
     },
@@ -10452,7 +10292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.419996902933878,
+      "beta": 1.4199964518828978,
       "maxDay21": 0.08154782778989755
      }
     },
@@ -10492,7 +10332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.023111568116524425,
+      "beta": -0.02311205444908354,
       "maxDay21": 0.024014530764574493
      }
     },
@@ -10532,7 +10372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5312770844137746,
+      "beta": 0.5312783691259902,
       "maxDay21": 0.02970583298627072
      }
     },
@@ -10572,7 +10412,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3077291677468368,
+      "beta": 1.30773003998099,
       "maxDay21": 0.15751300703110016
      }
     },
@@ -10612,7 +10452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3692117698107365,
+      "beta": 0.36921222387139085,
       "maxDay21": 0.03948607290038164
      }
     },
@@ -10652,7 +10492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8146261274128276,
+      "beta": 0.8146265063758741,
       "maxDay21": 0.09731008772369942
      }
     },
@@ -10692,7 +10532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.2820748680797927,
+      "beta": 0.28207527566297164,
       "maxDay21": 0.046792288500793866
      }
     },
@@ -10732,7 +10572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6408735518869486,
+      "beta": 0.6408738910941082,
       "maxDay21": 0.09595242090792655
      }
     },
@@ -10772,7 +10612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6422051294999586,
+      "beta": 0.6422047982473641,
       "maxDay21": 0.03772745390919896
      }
     },
@@ -10812,7 +10652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5437267330654456,
+      "beta": 1.543723762173537,
       "maxDay21": 0.0980212201097923
      }
     },
@@ -10852,7 +10692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.31607216076818334,
+      "beta": 0.3160717020092512,
       "maxDay21": 0.03803965983913393
      }
     },
@@ -10892,7 +10732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.794936691950483,
+      "beta": 0.7949359122167858,
       "maxDay21": 0.0375730631395228
      }
     },
@@ -10932,7 +10772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.6022204100870752,
+      "beta": 1.6022223766649086,
       "maxDay21": 0.06734085079763652
      }
     },
@@ -10972,7 +10812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3373233562592566,
+      "beta": 1.3373237180302353,
       "maxDay21": 0.03752757100481108
      }
     },
@@ -11012,7 +10852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.48673217650265427,
+      "beta": 0.4867330220522318,
       "maxDay21": 0.03880336014280705
      }
     },
@@ -11052,7 +10892,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.1523537501362093,
+      "beta": 2.152355946866371,
       "maxDay21": 0.11462605775060153
      }
     },
@@ -11092,7 +10932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2314289821287476,
+      "beta": 1.2314267796056666,
       "maxDay21": 0.0779510495322111
      }
     },
@@ -11132,7 +10972,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.7012935826511195,
+      "beta": 2.70129282147404,
       "maxDay21": 0.07771969418326607
      }
     },
@@ -11172,7 +11012,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.3989972750167103,
+      "beta": 2.3989991190764135,
       "maxDay21": 0.11293440878340677
      }
     },
@@ -11212,7 +11052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3584839984884523,
+      "beta": 0.3584838137152754,
       "maxDay21": 0.026011564470181714
      }
     },
@@ -11252,7 +11092,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.3239503026317117,
+      "beta": 1.323950430069324,
       "maxDay21": 0.061005576362823
      }
     },
@@ -11264,6 +11104,46 @@
    },
    "known": 4,
    "level": "clean"
+  },
+  "ULCC": {
+   "asOf": "2026-12-04",
+   "companyName": "Frontier Group Holdings, Inc.",
+   "count": 2,
+   "flags": {
+    "ASSET_BLOAT": {
+     "on": false,
+     "rule": "assets +50% in a year",
+     "value": 0.17341134405980818
+    },
+    "DILUTION": {
+     "on": false,
+     "rule": "shares +10% in a year",
+     "value": 0.01583713247330687
+    },
+    "LOSS": {
+     "on": true,
+     "rule": "operating loss or negative free cash flow",
+     "value": {
+      "freeCashFlow": -624000000.0,
+      "operatingIncome": -149000000.0
+     }
+    },
+    "LOTTO": {
+     "on": true,
+     "rule": "beta > 2 or a +15% day in the last month",
+     "value": {
+      "beta": 2.1975038915072655,
+      "maxDay21": 0.11864404672233198
+     }
+    },
+    "SHORT": {
+     "on": true,
+     "rule": "short > 15% of float (info only, not counted)",
+     "value": 0.38740003
+    }
+   },
+   "known": 4,
+   "level": "caution"
   },
   "UNFI": {
    "asOf": "2026-12-09",
@@ -11292,7 +11172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.3353823196206251,
+      "beta": 0.33538302194872927,
       "maxDay21": 0.13854054783912506
      }
     },
@@ -11332,7 +11212,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2459074130684917,
+      "beta": 1.2459092901142461,
       "maxDay21": 0.06910610829976682
      }
     },
@@ -11372,7 +11252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.38439401599500833,
+      "beta": 0.3843923585885035,
       "maxDay21": 0.04635985184908731
      }
     },
@@ -11412,7 +11292,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.314291134130047,
+      "beta": 0.3142913243428152,
       "maxDay21": 0.019154255847419144
      }
     },
@@ -11452,7 +11332,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.086027628998566,
+      "beta": 1.0860275538621125,
       "maxDay21": 0.10504625848743054
      }
     },
@@ -11492,7 +11372,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.41718786627259385,
+      "beta": 0.41718876227126517,
       "maxDay21": 0.03694915771484375
      }
     },
@@ -11532,7 +11412,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.2317920551539898,
+      "beta": 1.2317918486546324,
       "maxDay21": 0.04159112280269506
      }
     },
@@ -11572,7 +11452,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.4536916680745954,
+      "beta": 0.4536914071219988,
       "maxDay21": 0.027104829154394494
      }
     },
@@ -11612,7 +11492,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.07515475094804243,
+      "beta": 0.07515505488749533,
       "maxDay21": 0.04004646270397183
      }
     },
@@ -11652,7 +11532,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.8714955101053256,
+      "beta": 0.8714984123837884,
       "maxDay21": 0.06453088433846821
      }
     },
@@ -11692,7 +11572,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.5191905410786237,
+      "beta": 1.5191895344319157,
       "maxDay21": 0.06860247615327242
      }
     },
@@ -11732,7 +11612,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5668179589296694,
+      "beta": 0.566818797020413,
       "maxDay21": 0.05821383602376362
      }
     },
@@ -11772,7 +11652,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": -0.17534076767353007,
+      "beta": -0.1753399926759095,
       "maxDay21": 0.03706764947337171
      }
     },
@@ -11812,7 +11692,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.10536981199129024,
+      "beta": 0.10537001166033161,
       "maxDay21": 0.023618726989191652
      }
     },
@@ -11852,7 +11732,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5955604421296626,
+      "beta": 0.595559133980333,
       "maxDay21": 0.024769161853199106
      }
     },
@@ -11892,7 +11772,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.0700235898295172,
+      "beta": 1.0700231101015467,
       "maxDay21": 0.11947323443749425
      }
     },
@@ -11932,7 +11812,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6100471007599265,
+      "beta": 0.610047133623633,
       "maxDay21": 0.01687338593670984
      }
     },
@@ -11972,7 +11852,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.892784962492689,
+      "beta": 0.8927838953347286,
       "maxDay21": 0.08008214262751312
      }
     },
@@ -12012,7 +11892,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.5291731427994363,
+      "beta": 0.5291725677905887,
       "maxDay21": 0.029692914963259875
      }
     },
@@ -12052,7 +11932,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.9133519420528964,
+      "beta": 0.9133523594822703,
       "maxDay21": 0.03628442209193672
      }
     },
@@ -12092,7 +11972,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.116246787282313,
+      "beta": 1.1162477027377138,
       "maxDay21": 0.08832525038432615
      }
     },
@@ -12132,7 +12012,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.0892929853043189,
+      "beta": 0.08929389475179131,
       "maxDay21": 0.043588157762673996
      }
     },
@@ -12172,7 +12052,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.519946303109562,
+      "beta": 0.5199465853219908,
       "maxDay21": 0.022946304680680596
      }
     },
@@ -12212,7 +12092,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.07631255385894,
+      "beta": 2.0763160968173913,
       "maxDay21": 0.048107930017443845
      }
     },
@@ -12252,7 +12132,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.213366446340311,
+      "beta": 1.2133663932043877,
       "maxDay21": 0.08558437000114094
      }
     },
@@ -12292,7 +12172,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.742490473318336,
+      "beta": 0.7424904862355889,
       "maxDay21": 0.06148744005515572
      }
     },
@@ -12332,7 +12212,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 2.141127154222562,
+      "beta": 2.1411280180160035,
       "maxDay21": 0.09894951045903766
      }
     },
@@ -12372,7 +12252,7 @@
      "on": false,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 0.6676341446226643,
+      "beta": 0.6676312059003445,
       "maxDay21": 0.03318657363524946
      }
     },
@@ -12412,7 +12292,7 @@
      "on": true,
      "rule": "beta > 2 or a +15% day in the last month",
      "value": {
-      "beta": 1.346758204073947,
+      "beta": 1.3467600353644964,
       "maxDay21": 0.17667588992368577
      }
     },
@@ -12428,14 +12308,14 @@
  },
  "tracked": {
   "caution": {
-   "avgExcess": 19.9,
-   "avgReturn": 14.7,
-   "n": 44
+   "avgExcess": 19.4,
+   "avgReturn": 14.3,
+   "n": 45
   },
   "clean": {
-   "avgExcess": 12.0,
-   "avgReturn": 7.4,
-   "n": 245
+   "avgExcess": 12.1,
+   "avgReturn": 7.5,
+   "n": 242
   },
   "veto": {
    "avgExcess": 9.2,
