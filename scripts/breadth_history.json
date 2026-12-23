@@ -1,23 +1,6 @@
 {
   "snapshots": [
     {
-      "date": "2026-08-21",
-      "stage2Count": 14,
-      "breakoutCount": 2,
-      "breakoutTickers": [
-        "EE",
-        "EET"
-      ],
-      "spy": {
-        "price": 765.72,
-        "sma50": 751.56
-      },
-      "qqq": {
-        "price": 713.44,
-        "sma50": 713.35
-      }
-    },
-    {
       "date": "2026-08-22",
       "stage2Count": 10,
       "breakoutCount": 0,
@@ -4332,6 +4315,70 @@
       "qqq": {
         "price": 665.04,
         "sma50": 673.92
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "stage2Count": 221,
+      "breakoutCount": 49,
+      "breakoutTickers": [
+        "ANET",
+        "APPN",
+        "AVAH",
+        "AVPT",
+        "AXGN",
+        "BAH",
+        "BB",
+        "BILL",
+        "BIP",
+        "BRBR",
+        "CDW",
+        "CRCT",
+        "EXLS",
+        "EXTR",
+        "FTRE",
+        "GEN",
+        "GEO",
+        "HNGE",
+        "HUM",
+        "ICLR",
+        "LFST",
+        "LH",
+        "LILA",
+        "LILAK",
+        "LIND",
+        "LSCC",
+        "NET",
+        "NSIT",
+        "OKTA",
+        "ONC",
+        "P",
+        "PGNY",
+        "PSX",
+        "PTC",
+        "RBLX",
+        "REGN",
+        "RELY",
+        "RVTY",
+        "RXO",
+        "S",
+        "SEPN",
+        "SGRY",
+        "SIRI",
+        "TRMD",
+        "VCEL",
+        "VRNS",
+        "VSTS",
+        "XERS",
+        "ZIM"
+      ],
+      "spy": {
+        "price": 729.72,
+        "sma50": 737.83
+      },
+      "qqq": {
+        "price": 671.68,
+        "sma50": 674.05
       }
     }
   ]
